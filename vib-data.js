@@ -49854,7 +49854,7 @@ const VIB_PRODUCTEN = [
     "taal": "en"
    }
   ],
-  "artikelstatus": "eventuate",
+  "artikelstatus": "active",
   "status": "onzeker",
   "problemen": [
    "VIB lijkt niet Nederlands (Engels)"
