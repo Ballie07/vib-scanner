@@ -11,14 +11,14 @@ const VIB_PRODUCTEN = [
   "unNummers": [
    "UN1760"
   ],
-  "vibDatum": "01-06-2023",
+  "vibDatum": "23-10-2023",
   "verlopen": false,
   "taal": "nl",
   "vibPdf": "vib/54930.pdf",
   "alleVibs": [
    {
     "pdf": "vib/54930.pdf",
-    "datum": "01-06-2023",
+    "datum": "23-10-2023",
     "verlopen": false,
     "taal": "nl"
    }
@@ -32,239 +32,235 @@ const VIB_PRODUCTEN = [
    "8": [
     {
      "soort": "kop",
-     "tekst": "8.2 Contrôles de l’exposition"
+     "tekst": "8.2 Maatregelen ter beheersing van blootstelling"
     },
     {
      "soort": "alinea",
-     "tekst": "A.- Mesures de protection individuelle, telles que les équipements de protection individuelle À titre de mesure préventive, il est recommandé d’utiliser les équipements de protection individuelle basiques, avec le <marquage CE> correspondant. Pour plus de renseignements sur les équipements de protection individuelle (stockage, utilisation, nettoyage, entretien, type de protection,…) consulter la brochure d’informations fournie par le fabricant de l’EPI. Les indications formulées dans ce point concernent le produit pur. Les mesures de protection concernant le produit dilué pourront varier en fonction de son degré de dilution, de son utilisation, de la méthode d’application, etc. Pour déterminer l’obligation d’installer des douches de sécurité et/ou des rince-œil de secours dans les entrepôts, respecter la règlementation concernant le stockage de produits chimiques applicable dans chaque cas. Pour plus de renseignements, se référer aux sous-rubriques 7.1 et 7.2. Toute l´information contenue ici est une recommandation qui nécessite une spécification de la part des services de prévention des risques au travail, si la société dispose de mesures supplémentaires. B.- Protection respiratoire. L’utilisation d’équipements de protection sera nécessaire en cas de formation de brouillard ou dans le cas où la limite d’exposition professionnelle serait dépassée. C.- Protection spécifique pour les mains."
+     "tekst": "A.- Individuele beschermingsmaatregelen, zoals persoonlijke beschermingsmiddelen Als preventiemaatregel wordt het gebruik van essentiële persoonlijke beschermingsmiddelen met de overeenkomstige \"CE- markering\" aanbevolen. Voor meer informatie over persoonlijke beschermingsmiddelen (opslag, gebruik, reiniging, onderhoud, beschermingsniveau...) de informatiebrochure raadplegen die overhandigd is door de fabrikant van de PBM. De aanwijzingen in dit punt hebben betrekking op het zuivere product. De beschermingsmaatregelen voor het verdunde product kunnen variëren naargelang hun mate van vermenging, gebruik, methode van toepassing enz. Om de verplichting tot installatie van nooddouches en/of oogbaden in de magazijnen te bepalen, zal rekening gehouden worden met de toepasselijke normen inzake de opslag van chemische producten. Voor meer informatie zie rubrieken 7.1 en 7.2. B.- Ademhalingsbescherming Het gebruik van beschermingsmiddelen is nodig in geval van nevelvorming of indien de grenswaarden voor beroepsmatige blootstelling overschreden worden. C.- Specifieke bescherming van de handen"
     },
     {
      "soort": "tabel",
      "rijen": [
       [
-       "Pictogramme",
-       "PPE Gants de protection contre les                                            Remplacer les gants en cas de détérioration. Pour les risques mineurs                                                     périodes d´exposition prolongées du produit, il est",
-       "Marquage",
-       "normes ECN professionnels/industriels d´utiliser des gants CE III,",
-       "Observations recommandé aux utilisateurs conformément aux normes EN 420 et EN 374"
+       "Pictogram Verplichte",
+       "PBM Beschermende handschoen                                                   Vervang de handschoenen voordat ze enige tekenen voor kleinere risico's                                                      van verslechtering vertonen. Voor langere",
+       "Labelling",
+       "CEN-normen",
+       "Waarnemingen blootstellingsperiodes aan het product wordt voor professionele/industriële gebruikers aanbevolen CE III-handschoenen in overeenstemming met de EN"
       ]
      ]
     },
     {
      "soort": "alinea",
-     "tekst": "Protection des mains obligatoire Étant donné que le produit est un mélange de différents matériaux, la résistance de la matière des gants ne peut pas être calculée au préalable de manière fiable et par conséquent ils devront être controlés avant leur utilisation."
+     "tekst": "bescherming van de 420:2004+A1:2010- en EN 374-1:2016-richtlijnen te handen gebruiken"
     },
     {
      "soort": "alinea",
-     "tekst": "D.- Protection du visage et des yeux"
+     "tekst": "Aangezien het product een mengsel is van verschillende materialen, kan de weerstand van de handschoenen niet volledig betrouwbaar berekend worden en moet die derhalve voor de toepassing worden gecontroleerd. D.- Oog- en gezichtsbescherming"
     },
     {
      "soort": "tabel",
      "rijen": [
       [
-       "Pictogramme",
-       "PPE",
-       "Marquage",
-       "normes ECN",
-       "Observations"
+       "Pictogram",
+       "PBM",
+       "Labelling",
+       "CEN-normen",
+       "Waarnemingen"
       ],
       [
        "",
-       "Lunettes panoramiques",
+       "Chemische veiligheidsbril",
        "",
        "EN 166:2002",
-       "Nettoyer quotidiennement et désinfecter"
+       "Dagelijks reinigen en regelmatig ontsmetten volgens"
       ],
       [
-       "Protection du visage obligatoire",
-       "contre les éclaboussures/projections                                                                fabricant. À utiliser s´il y a un risque",
+       "Verplichte",
+       "(ruimzichtbril) met zijkleppen",
        "",
        "EN ISO 4007:2018",
-       "régulièrement en suivant les instructions du d’éclaboussements."
+       "de instructies van de fabrikant. Het gebruik wordt aanbevolen in geval van spatgevaar."
       ]
      ]
     },
     {
      "soort": "alinea",
-     "tekst": "E.- Protection du corps"
+     "tekst": "bescherming van het gelaat"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "E.- Lichaamsbescherming"
     },
     {
      "soort": "tabel",
      "rijen": [
       [
-       "Pictogramme",
-       "PPE Vêtements de travail                                                           Remplacer en cas de signe de détérioration. Pour les",
-       "Marquage",
-       "normes ECN",
-       "Observations périodes prolongées d´exposition au produit par des utilisateurs professionnels/industriels, il est recommandé d´utiliser CE III, conformément aux normes EN ISO 6529:2001, EN ISO 6530:2005, EN ISO 13688:2013, EN 464:1994"
+       "Pictogram",
+       "PBM Werkkleding                                                          Vervang bij enig teken van verderf. Voor lange",
+       "Labelling",
+       "CEN-normen",
+       "Waarnemingen periodes van blootstelling aan het product wordt aanbevolen voor commerciële/industriële gebruikers CE III, in overeenstemming met de regels EN ISO 6529:2013, EN ISO 6530:2005, EN ISO 13688:2013, EN 464:1994"
+      ],
+      [
+       "Pictogram",
+       "PBM",
+       "Labelling",
+       "CEN-normen",
+       "Waarnemingen"
       ],
       [
        "",
-       "Chaussures de travail antidérapantes                                                               périodes prolongées d´exposition au produit par des",
+       "Anti-slip werkschoenen",
        "",
        "EN ISO 20347:2012",
-       "Remplacer en cas de signe de détérioration. Pour les utilisateurs professionnels/industriels, il est recommandé d´utiliser CE III, conformément aux normes EN ISO 20345 et EN 13832-1"
+       "Vervang bij enig teken van verderf. Voor lange periodes van blootstelling aan het product wordt aanbevolen voor commerciële/industriële gebruikers CE III, in overeenstemming met de regels EN ISO 20345:2012 en EN 13832-1:2007"
       ]
      ]
     },
     {
      "soort": "alinea",
-     "tekst": "F.- Mesures complémentaires d'urgence"
+     "tekst": "F.- Aanvullende noodmaatregelen"
     },
     {
      "soort": "tabel",
      "rijen": [
       [
-       "Mesure d'urgence Douche d'urgence                                                                   Rincer œil",
-       "normes ANSI Z358-1                                                                      DIN 12 899 ISO 3864-1:2011, ISO 3864-4:2011                                                ISO 3864-1:2011, ISO 3864-4:2011",
-       "Mesure d'urgence",
-       "normes"
+       "Noodmaatregel Nooddouche                                                                       Oogbad",
+       "Normen ANSI Z358-1                                                                    DIN 12 899 ISO 3864-1:2011, ISO 3864-4:2011                                              ISO 3864-1:2011, ISO 3864-4:2011",
+       "Noodmaatregel",
+       "Normen"
       ]
      ]
     },
     {
      "soort": "alinea",
-     "tekst": "Contrôles d’exposition liés à la protection de l’environnement: En vertu de la législation communautaire sur la protection environnementale, il est recommandé d´éviter tout déversement du produit mais aussi de son emballage dans l´environnement. Pour obtenir des informations supplémentaires voir sous-rubrique 7.1.D"
-    },
-    {
-     "soort": "alinea",
-     "tekst": "Composés organiques volatiles: Conformément à l´application de la Directive 2010/75/EU, ce produit offre les caractéristiques suivantes:"
-    },
-    {
-     "soort": "veld",
-     "kopje": "C.O.V. (2010/75/UE)",
-     "tekst": "0 % poids"
-    },
-    {
-     "soort": "veld",
-     "kopje": "Concentration de C.O.V. à 20 ºC",
-     "tekst": "0 kg/m³ (0 g/L)"
-    },
-    {
-     "soort": "veld",
-     "kopje": "Nombre moyen de carbone",
-     "tekst": "Pas pertinent"
-    },
-    {
-     "soort": "veld",
-     "kopje": "Poids moléculaire moyen",
-     "tekst": "Pas pertinent"
+     "tekst": "Beheersing van milieublootstelling: Onder de EU-wetgeving op de bescherming van het milieu is het aanbevolen om het lozen van zowel het product als de verpakking te voorkomen. Voor meer informatie zie rubriek 7.1.D Vluchtige organische stoffen: In toepassing van Richtlijn 2010/75/EU, heeft dit product de volgende kenmerken: VOS (levering): 0 % gewicht Concentratie VOS op 20 ºC: 0 kg/m³ (0 g/L) Gemiddeld koolstofgetal: Niet van toepassing Gemiddelde molecuulmassa: Niet van toepassing"
     }
    ],
    "4": [
     {
      "soort": "kop",
-     "tekst": "4.1 Description des premiers secours"
+     "tekst": "4.1 Beschrijving van de eerstehulpmaatregelen"
     },
     {
      "soort": "alinea",
-     "tekst": "Les symptômes résultant d´une intoxication peuvent survenir après l´exposition, raison pour laquelle, en cas de doute, toute exposition directe au produit chimique ou persistance de la gêne exige des soins médicaux, en fournissant la FDS du produit concerné. Par inhalation: Il s´agit d´un produit jugé non dangereux par inhalation. Il est toutefois recommandé, en cas de symptômes d´intoxication d´enlever la personne affectée du lieu d´exposition, de lui fournir de l´air propre et de la maintenir au repos. Demander des soins médicaux si les symptômes persistent. Par contact cutané: Peut provoquer une allergie cutanée. En cas de contact, il est recommandé de rincer la zone affectée à l’eau claire et de nettoyer avec du savon neutre. En cas de manifestations cutanées (démangeaison, rougeur, éruptions cutanées, ampoules,…), consultez un médecin muni de la Fiche de Données de Sécurité. Par contact avec les yeux: Rincer les yeux avec de l´eau en abondance à température ambiante au minimum pendant 15 minutes. Éviter que la personne affectée se frotte ou ferme les yeux. Si la personne accidentée utilise des lentilles de contact, celles-ci devront être enlevées à condition qu´elles ne soient pas collées aux yeux, auquel cas, cela pourrait provoquer des lésions supplémentaires. Dans tous les cas et après nettoyage, il faudra se rendre chez un médecin le plus rapidement possible muni de la FDS du produit. Par ingestion/aspiration: Ne pas provoquer de vomissement. En cas de vomissement, maintenir la tête penchée en avant pour éviter toute aspiration. Maintenir la personne affectée au repos. Rincer la bouche et la gorge, vu qu´il est possible qu´elles aient été touchées lors de l´ingestion."
+     "tekst": "De symptomen kunnen optreden ten gevolge van intoxicatie na blootstelling aan het chemische product. In geval van onwelzijn is het nodig medische hulp te zoeken en het veiligheidsblad van dit product tonen. Door inademing: Het product is niet ingedeeld als gevaarlijk bij inhalatie. In geval van symptomen van vergiftiging is het echter aanbevolen de patiënt weg te halen uit de plaats van blootstelling, frisse lucht toedienen en laten rusten. Een arts raadplegen als de symptomen aanhouden. Door contact met de huid: Kan een allergische huidreactie veroorzaken. In geval van contact wordt aanbevolen de huid grondig te reinigen met water en neutrale zeep. In geval van afwijkingen van de huid (branderig gevoel, rode vlekken, uitslag, blaren...) een arts raadplegen en dit veiligheidsinformatieblad tonen. Door contact met de ogen: Spoel de ogen met water bij kamertemperatuur gedurende ten minste 15 minuten. Vermijd dat de patiënt zich in de ogen wrijft of ze sluit. Indien de patiënt contactlenzen draagt, deze verwijderen zodat deze niet aan de ogen blijven vastplakken en bijkomende schade teweegbrengen. In elk geval na het reinigen zo snel mogelijk een arts raadplegen en het veiligheidsinformatieblad van het product tonen. Door inname/inademing: Niet laten braken. In geval van braken het hoofd naar voren kantelen om inademing ervan te voorkomen. De patiënt rustig houden. De mond en de keel spoelen, omdat er een mogelijkheid bestaat dat deze aangetast werden tijdens de inhalatie."
     },
     {
      "soort": "kop",
-     "tekst": "4.2 Principaux symptômes et effets, aigus et différés"
+     "tekst": "4.2 Belangrijkste acute en uitgestelde symptomen en effecten"
     },
     {
      "soort": "alinea",
-     "tekst": "Les effets aigus et à retardement sont ceux signalés dans les rubriques 2 et 11."
+     "tekst": "De acute en uitgestelde effecten zijn aangegeven in rubrieken 2 en 11."
     },
     {
      "soort": "kop",
-     "tekst": "4.3 Indication des éventuels soins médicaux immédiats et traitements particuliers nécessaires"
+     "tekst": "4.3 Vermelding van de vereiste onmiddellijke medische verzorging en speciale behandeling"
     },
     {
      "soort": "alinea",
-     "tekst": "Pas pertinent"
+     "tekst": "Niet van toepassing"
     }
    ],
    "6": [
     {
      "soort": "kop",
-     "tekst": "6.1 Précautions individuelles, équipement de protection et procédures d’urgence"
+     "tekst": "6.1 Persoonlijke voorzorgsmaatregelen, beschermingsmiddelen en noodprocedures"
     },
     {
      "soort": "alinea",
-     "tekst": "Pour les non-secouristes: Isoler les fuites à condition qu´il n´y ait pas de risque supplémentaire pour les personnes en charge de cette tâche. En cas de contact potentiel avec le produit déversé, il est obligatoire de porter l’équipement de protection individuelle (Voir rubrique 8). Évacuer la zone et maintenir éloignées les personnes sans protection. Pour les secouristes: Porter un équipement de sécurité. Eloigner les personnes non protégées. Voir rubrique 8."
+     "tekst": "Voor andere personen dan de hulpdiensten: Lekken isoleren opdat ze geen extra risico zouden vormen voor de mensen die deze taken uitvoeren. Gezien de mogelijke blootstelling aan het geloosde product is het gebruik van persoonlijke beschermingsmiddelen verplicht (zie rubriek 8). De omgeving evacueren en de onbeschermde personen op afstand houden. Voor de hulpdiensten: Beschermende kleding aantrekken. Niet beschermde personen op afstand houden. Zie rubriek 8."
     },
     {
      "soort": "kop",
-     "tekst": "6.2 Précautions pour la protection de l’environnement"
+     "tekst": "6.2 Milieuvoorzorgsmaatregelen"
     },
     {
      "soort": "alinea",
-     "tekst": "Éviter impérativement tout type de déversement en milieu aquatique. Conserver le produit absorbé dans des récipients hermétiques. Notifier à l´autorité compétente en cas d´exposition auprès du public ou de l´environnement."
+     "tekst": "Lozingen in het aquatisch milieu ten allen koste vermijden. Het geabsorbeerde / opgevangen product op geschikte wijze opslaan in hermetisch afgesloten containers. De bevoegde autoriteit inlichten in het geval van blootstelling aan het grote publiek of het milieu ."
     },
     {
      "soort": "kop",
-     "tekst": "6.3 Méthodes et matériel de confinement et de nettoyage"
+     "tekst": "6.3 Insluitings- en reinigingsmethoden en -materiaal"
     },
     {
      "soort": "alinea",
-     "tekst": "Nous préconisons: Absorber le déversement au moyen de sable ou d´un absorbant inerte et le mettre en lieu sûr. Ne pas absorber au moyen de sciure ou autres absorbants combustibles. Pour toute autre information relative à l´élimination, consulter la rubrique 13."
+     "tekst": "is het raadzaam: Het gelekte product absorberen met zand of inert absorptiemiddel en naar een veilige plaats brengen. Niet absorberen in zaagsel of andere brandbare absorptiemiddelen. Voor instructies over de verwijdering rubriek 13 raadplegen."
     },
     {
      "soort": "kop",
-     "tekst": "6.4 Référence à d´autres rubriques"
+     "tekst": "6.4 Verwijzing naar andere rubrieken"
     },
     {
      "soort": "alinea",
-     "tekst": "Voir les rubriques 8 et 13."
+     "tekst": "Zie rubrieken 8 en 13."
     }
    ],
    "5": [
     {
      "soort": "kop",
-     "tekst": "5.1 Moyens d’extinction"
+     "tekst": "5.1 Blusmiddelen"
     },
     {
      "soort": "alinea",
-     "tekst": "Moyens d’extinction appropriés: Produit non inflammable dans des conditions normales de stockage, de manipulation et d´utilisation. En cas d´inflammation provoquée par manipulation, stockage ou usage non conforme, utiliser de préférence des extincteurs à poudre polyvalente (poudre ABC), conformément au règlement sur les installations de protection incendie. Moyens d’extinction inappropriés: Pas pertinent"
+     "tekst": "Geschikte blusmiddelen: Niet brandbaar onder normale opslag, hantering en gebruik. In het geval van een ontsteking als gevolg van behandeling, opslag of verkeerd gebruik, bij voorkeur polyvalente poederblussers (ABC-poeder) gebruiken volgens de regels van de brandveiligheid Ongeschikte blusmiddelen: Niet van toepassng."
     },
     {
      "soort": "kop",
-     "tekst": "5.2 Dangers particuliers résultant de la substance ou du mélange"
+     "tekst": "5.2 Speciale gevaren die door de stof of het mengsel worden veroorzaakt"
     },
     {
      "soort": "alinea",
-     "tekst": "La réaction suite à la combustion ou décomposition thermique peut s'avérer très toxique et par conséquent, représenter un risque très élevé pour la santé."
+     "tekst": "Als gevolg van de verbranding of de thermische ontbindingsreactie worden bijproducten gegenereerd die zeer toxisch zijn en derhalve een groot risico voor de gezondheid kunnen vormen."
     },
     {
      "soort": "kop",
-     "tekst": "5.3 Conseils aux pompiers"
+     "tekst": "5.3 Advies voor brandweerlieden"
     },
     {
      "soort": "alinea",
-     "tekst": "En fonction de l´ampleur de l´incendie, il pourra être nécessaire de porter des vêtements de protection intégrale ainsi qu´un équipement respiratoire personnel. Disposer d´un minimum d´installations d´urgence ou d´éléments d´intervention (couvertures ignifuges, trousse à pharmacie...) selon la Directive 89/654/CE. Dispositions supplémentaires: Intervenir conformément au Plan d´Urgences Intérieur et aux Fiches d´information relatives aux interventions en cas d´accidents et autres urgences. Supprimer toute source d´ignition. En cas d´incendie, refroidir les containers de stockage des produits susceptibles de s´enflammer ou d´exploser en raison des températures élevées. Éviter le déversement des produits servant à éteindre l´incendie en milieu aquatique."
+     "tekst": "Afhankelijk van de grootte van de brand kan het noodzakelijk zijn om een complete beschermende kleding en ademhalingstoestellen te gebruiken. Beschikken over een minimum van noodvoorzieningen of hulpelementen (branddekens, draagbare EHBO-kit, ...), in overeenstemming met de RD486 / 1997 en latere wijzigingen Bijkomende bepalingen: Handelen volgens het noodplan en de informatiebladen over de maatregelen in verband met ongevallen en andere noodgevallen. Verwijder alle ontstekingsbronnen. In geval van brand de containers en de opslagtanks van licht ontvlambare producten afkoelen, omdat deze explosies of kokende vloeistof-gasexpansie-explosies kunnen veroorzaken als gevolg van de hoge temperaturen. Vermijd het lozen van de gebruikte producten tijdens het blussen van de brand in het aquatisch milieu."
     }
    ],
    "13": [
     {
      "soort": "kop",
-     "tekst": "13.1 Méthodes de traitement des déchets"
+     "tekst": "13.1 Afvalverwerkingsmethoden"
     },
     {
      "soort": "tabel",
      "rijen": [
       [
        "Code",
-       "Description",
-       "Type de déchet (Règlement (UE) n °1357/2014)"
+       "Beschrijving",
+       "Afvaltype (Verordening (EU) nr. 1357/2014)"
       ],
       [
-       "autres solvants, liquides de lavage et liqueurs mères organiques",
+       "overige organische oplosmiddelen, wasvloeistoffen en moederlogen",
        "",
-       "Dangereux"
+       "Gevaarlijk"
       ]
      ]
     },
     {
      "soort": "alinea",
-     "tekst": "Type de déchets (Règlement (UE) n °1357/2014): HP14 Écotoxique, HP4 Irritant — irritation cutanée et lésions oculaires Gestion du déchet (élimination et évaluation): Consulter le responsable des déchets compétent en matière d´évaluation et élimination conformément à l´Annexe 1 et l´Annexe 2 (Directive 2008/98/CE, Décret no 2011-828, Ordonnance no 2010-1579). Conformément aux codes 15 01 (2014/955/CE), au cas où l´emballage entrerait en contact avec le produit, il faudra procéder de la même façon qu´avec le propre produit, dans le cas contraire, il faudra le traiter comme un résidu non dangereux. Il est fortement déconseillé de le verser dans des cours d´eau. Voir sous-rubrique 6.2. Dispositions se rapportant au traitement des déchets: Conformément à l´Annexe II du Règlement (CE) nº1907/2006 (REACH) les dispositions communautaires ou nationales se rapportant au traitement des déchets sont appliquées."
+     "tekst": "Type afval (Verordening (EU) nr. 1357/2014): HP14 Ecotoxisch, HP4 Irriterend — huidirritatie en oogletsel Afvalbeheer (eliminatie en nuttige toepassing): De geautoriseerde afvalbeheerder inlichten over de valorisatie- en eliminatiewerkzaamheden volgens Annex 1 en Annex 2 (Richtlijn 2008/98/CE). In overeenkomst met de codes 15 01 (2014/955/EU) wordt het afval in het geval dat de container in direct contact is geweest met het product op dezelfde wijze verwerkt als het product zelf. In het andere geval moet het behandeld worden als ongevaarlijk afval. De lozing van het product in waterlopen wordt niet aanbevolen. Zie rubriek 6.2. Wettelijke bepalingen inzake het afvalbeheer: Overeenkomstig Bijlage II van de Verordening (EG) nr. 1907/2006 (REACH) worden de communautaire of nationale bepalingen inzake het afvalbeheer vastgesteld."
     },
     {
      "soort": "veld",
-     "kopje": "Législation communautaire",
-     "tekst": "Directive 2008/98/CE, 2014/955/CE, Règlement (UE) n °1357/2014"
+     "kopje": "Communautaire wetgeving",
+     "tekst": "Richtlijn 2008/98/EEG, 2014/955/EU, Verordening (EU) nr. 1357/2014"
+    },
+    {
+     "soort": "veld",
+     "kopje": "Nationaal wetgeving",
+     "tekst": "Regeling van de Staatssecretaris van Infrastructuur en Milieu van 7 februari 2011, nr. BJZ2011034906, Wet"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "2011/103, Besluit 2011/104"
     }
    ]
   }
@@ -15061,14 +15057,14 @@ const VIB_PRODUCTEN = [
   "unNummers": [
    "UN0000"
   ],
-  "vibDatum": "31-08-2022",
+  "vibDatum": "05-12-2022",
   "verlopen": false,
   "taal": "nl",
   "vibPdf": "vib/1502.pdf",
   "alleVibs": [
    {
     "pdf": "vib/1502.pdf",
-    "datum": "31-08-2022",
+    "datum": "05-12-2022",
     "verlopen": false,
     "taal": "nl"
    }
@@ -15080,91 +15076,91 @@ const VIB_PRODUCTEN = [
    "8": [
     {
      "soort": "kop",
-     "tekst": "8.2 Contrôles de l’exposition"
+     "tekst": "8.2 Maatregelen ter beheersing van blootstelling"
     },
     {
      "soort": "alinea",
-     "tekst": "Mesures de protection individuelle, telles que les équipements de protection individuelle Utiliser des équipements de protection individuelle propres et correctement entretenus. Stocker les équipements de protection individuelle dans un endroit propre, à l'écart de la zone de travail. Lors de l'utilisation, ne pas manger, boire ou fumer. Enlever et laver les vêtements contaminés avant réutilisation. Assurer une ventilation adéquate, surtout dans les endroits clos. - Protection des yeux / du visage Eviter le contact avec les yeux. Avant toute manipulation de poudres ou émission de poussières, il est nécessaire de porter des lunettes masque conformes à la norme NF EN166. Le port de lunettes correctrices ne constitue pas une protection. Prévoir des fontaines oculaires dans les ateliers où le produit est manipulé de façon constante. |> - Protection des mains Utiliser des gants de protection appropriés résistants aux agents chimiques conformes à la norme EN ISO 374-1. La sélection des gants doit être faite en fonction de l'application et de la durée d'utilisation au poste de travail. Les gants de protection doivent être choisis en fonction du poste de travail : autres produits chimiques pouvant être manipulés, protections physiques nécessaires (coupure, piqûre, protection thermique), dextérité demandée. Type de gants conseillés : - Latex naturel |> - Protection du corps Eviter le contact avec la peau. Porter des vêtements de protection appropriés. Type de vêtement de protection approprié : Porter des vêtements de protection chimique contre les produits chimiques solides, particules en suspension dans l'air (type 5) conformes à la norme NF EN13982-1/A1 pour éviter tout contact avec la peau. Le personnel portera un vêtement de travail régulièrement lavé. Après contact avec le produit, toutes les parties du corps souillées devront être lavées. |> - Protection respiratoire Eviter l'inhalation des poussières. Type de masque FFP : Porter un demi-masque filtrant contre les poussières à usage unique conforme à la norme NF EN149/A1. Ne pas utiliser en espace clos et non ventilé."
+     "tekst": "Persoonlijke beschermingsmaatregelen, zoals persoonlijke beschermingsmiddelen Schone en correct onderhouden persoonlijke beschermingsmiddelen gebruiken. Sla de persoonlijke beschermingsmiddelen op in een schone ruimte, buiten de werkruimte. Tijdens het gebruik niet eten, drinken of roken. Besmette kleding uittrekken en wassen voor hergebruik. Zorgen voor een goede ventilatie, vooral in gesloten ruimtes. - Bescherming van de ogen / het gezicht Vermijd contact met de ogen. Voor het hanteren van poeder of stofuitstoot moet een integraalbril worden opgezet die voldoet aan de norm EN166. |> - Handbescherming. Draag geschikte beschermende handschoenen bij langdurig of herhaald contact met de huid. Aanbevolen type handschoenen : - Natuurlijk latex - Nitrielrubber (Copolymeer butadien-acrylonitriel (NBR)) - Lichaamsbescherming Het personeel dient regelmatig gewassen werkkleding te dragen. Na contact met het product moeten alle besmette lichaamsdelen gewassen worden. |> - Ademhalingsbescherming Vermijd het inademen van stof."
     }
    ],
    "4": [
     {
      "soort": "alinea",
-     "tekst": "D'une manière générale, en cas de doute ou si des symptômes persistent, toujours faire appel à un médecin. NE JAMAIS rien faire ingérer à une personne inconsciente."
+     "tekst": "In het algemeen, ingeval van twijfel of indien de verschijnselen aanhouden, altijd een arts waarschuwen. NOOIT iets laten inslikken door een bewusteloos persoon."
     },
     {
      "soort": "kop",
-     "tekst": "4.1 Description des mesures de premiers secours"
+     "tekst": "4.1 Beschrijving van de eerstehulpmaatregelen"
     },
     {
      "soort": "alinea",
-     "tekst": "En cas d'inhalation : En cas d'inhalation massive, transporter le patient à l'air libre et le garder au chaud et au repos. Ne rien faire absorber par la bouche. Consulter un médecin en cas de troubles. En cas de contact avec les yeux : Laver abondamment avec de l'eau douce et propre durant 15 minutes en maintenant les paupières écartées. Quelque soit l'état initial, adresser systématiquement le sujet chez un ophtalmologiste, en lui montrant l'étiquette. S'il apparaît une douleur, une rougeur ou une gêne visuelle, consulter un ophtalmologiste. En cas de contact avec la peau : Enlever les vêtements imprégnés et laver soigneusement la peau avec de l'eau et du savon ou utiliser un nettoyant connu. Prendre garde au produit pouvant subsister entre la peau et les vêtements, la montre, les chaussures, ..."
+     "tekst": "|> Bij blootstelling door inademing : Niet betroffen onder de normale omstandigheden voor gebruik. Bij spatten of contact met de ogen : Overvloedig reinigen met proper en zacht water gedurende 15 minuten terwijl de oogleden geopend zijn. Indien er pijn, roodheid plekken of gezichtshinder optreden, een oogarts raadplegen. |> Bij spatten of contact met de huid : Let op resten product die zich tussen de huid en kleding, horloge, schoenen kunnen bevinden... Medische hulp inroepen als irritatie optreedt. Was grondig met water. Bij inname door de mond : Een arts raadplegen en hem het etiket laten zien. In geval van een inslikken per ongeluk, een arts ontbieden om een oordeel te geven over de noodzakelijkheid van een toezicht en indien nodig een latere behandeling in een ziekenhuis of kliniek. Het etiket laten zien. Bij inslikken van een kleine hoeveelheid (niet meer dan een slok), de mond met water spoelen en een arts raadplegen. GEEN braken opwekken. Hou je rustig."
+    },
+    {
+     "soort": "kop",
+     "tekst": "4.2 Belangrijkste acute en uitgestelde symptomen en effecten"
     },
     {
      "soort": "alinea",
-     "tekst": "Lorsque la zone contaminée est étendue et/ou s'il apparaît des lésions cutanées, il est nécessaire de consulter un médecin ou de faire transférer en milieu hospitalier. En cas d'ingestion : Ne rien faire absorber par la bouche. En cas d'ingestion, si la quantité est peu importante, (pas plus d'une gorgée), rincer la bouche avec de l'eau et consulter un médecin. Faire immédiatement appel à un médecin et lui montrer l'étiquette. NE PAS faire vomir. Garder au repos. En cas d'ingestion accidentelle appeler un médecin pour juger de l'opportunité d'une surveillance et d'un traitement ultérieur en milieu hospitalier, si besoin est. Montrer l'étiquette |> 4.2. Principaux symptômes et effets, aigus et différés Voir la rubrique 11. |> 4.3. Indication des éventuels soins médicaux immédiats et traitements particuliers nécessaires Traiter de façon symptomatique."
+     "tekst": "Zie rubriek 11 voor meer informatie over gezondheidseffecten en symptomen."
+    },
+    {
+     "soort": "kop",
+     "tekst": "4.3 Vermelding van eventueel noodzakelijke onmiddellijke medische verzorging en speciale behandeling"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Behandel symptomatisch."
     }
    ],
    "6": [
     {
      "soort": "kop",
-     "tekst": "6.1 Précautions individuelles, équipement de protection et procédures d’urgence"
+     "tekst": "6.1 Persoonlijke voorzorgsmaatregelen, beschermingsmiddelen en noodprocedures"
     },
     {
      "soort": "alinea",
-     "tekst": "Se référer aux mesures de protection énumérées dans les rubriques 7 et 8. |> Pour les non-secouristes Eviter tout contact avec la peau et les yeux. Eviter l'inhalation des poussières. Prévoir une ventilation suffisante. Pour les secouristes Les intervenants seront munis d'équipements de protections individuelles appropriés (Se référer à la rubrique 8)."
-    },
-    {
-     "soort": "kop",
-     "tekst": "6.2 Précautions pour la protection de l’environnement"
+     "tekst": "Raadpleeg de beschermingsmaatregelen die in de rubrieken 7 en 8 vermeld staan Voor niet-EHBO-ers Aanraking met de huid en ogen vermijden. Voor de EHBO-ers: De interveniënten moeten zijn uitgerust met geschikte persoonlijke beschermingsmiddelen (raadpleeg onderdeel 8). |> 6.2. Milieuvoorzorgsmaatregelen Vermijd het binnendruipen in de rioleringen en waterlopen."
     },
     {
      "soort": "alinea",
-     "tekst": "Empêcher toute pénétration dans les égouts ou cours d'eau. |> 6.3. Méthodes et matériel de confinement et de nettoyage Récupérer le produit par moyen mécanique (balayage/aspirateur). L'élimination devra être effectuée par un récupérateur agréé."
-    },
-    {
-     "soort": "kop",
-     "tekst": "6.4 Référence à d’autres rubriques"
-    },
-    {
-     "soort": "alinea",
-     "tekst": "Afin d'obtenir des informations sur les équipements de protection personnels, consulter le chapitre 8. Afin d'obtenir des informations sur l'élimination, consulter le chapitre 13."
+     "tekst": "|> 6.3. Insluitings- en reinigingsmethoden en -materiaal Verzamel het product met mechanische middelen (vegen/stofzuiger). |> 6.4. Verwijzing naar andere rubrieken Voor informatie over persoonlijke beschermingsmiddelen, zie hoofdstuk 8. Voor informatie over verwijdering, zie hoofdstuk 13."
     }
    ],
    "5": [
     {
      "soort": "alinea",
-     "tekst": "Non inflammable."
+     "tekst": "Niet ontbrandbaar."
     },
     {
      "soort": "kop",
-     "tekst": "5.1 Moyens d’extinction"
+     "tekst": "5.1 Blusmiddelen"
     },
     {
      "soort": "alinea",
-     "tekst": "Moyens d’extinction appropriés En cas d'incendie, utiliser : - eau pulvérisée ou brouillard d'eau - mousse - poudres - dioxyde de carbone (CO2) Moyens d’extinction inappropriés En cas d'incendie, ne pas utiliser : - jet d'eau |> 5.2. Dangers particuliers résultant de la substance ou du mélange Un incendie produira souvent une épaisse fumée noire. L'exposition aux produits de décomposition peut comporter des risques pour la santé. Ne pas respirer les fumées. En cas d'incendie, peut se former : - monoxyde de carbone (CO) - dioxyde de carbone (CO2) - dioxyde de soufre (SO2) - cyanure d'hydrogène (HCN) - oxydes d'azote (NOx)"
+     "tekst": "Geschikte brandblusapparatuur. In geval van brand, gebruiken : - verstoven water of mist - schuim - poeder - kooldioxide (CO2) Ongeschikte brandblusapparatuur. In geval van brand, niet gebruiken : - waterspuit"
     },
     {
      "soort": "kop",
-     "tekst": "5.3 Conseils aux pompiers"
+     "tekst": "5.2 Speciale gevaren die door de stof of het mengsel worden veroorzaakt"
     },
     {
      "soort": "alinea",
-     "tekst": "En raison de la toxicité des gaz émis lors de la décomposition thermique des produits, les intervenants seront équipés d'appareils de protection respiratoire autonomes isolants."
+     "tekst": "Een brand brengt dikwijls een zwarte dikke rook voort. Blootstelling aan de afbraakproducten kan risico's voor de gezondheid inhouden. De rook niet inademen. In geval van brand, kan zich vormen : - koolmonoxide (CO) - kooldioxide (CO2) |> 5.3. Advies voor brandweerlieden Indien de gassen die bij de thermische ontbinding van het product vrijkomen, toxisch zijn, moet de interventie groep uitgerust zijn met isolerende autonome apparaten ter bescherming van de ademhaling. Verzamel verontreinigd bluswater apart. Niet in de riolering lozen. Koel tanks en onderdelen die aan de warmtestroom zijn blootgesteld en niet in de vlammen zijn gekomen af met water. Verwijder alle ontstekingsbronnen."
     }
    ],
    "13": [
     {
      "soort": "alinea",
-     "tekst": "Une gestion appropriée des déchets du mélange et/ou de son récipient doit être déterminée conformément aux dispositions de la directive 2008/98/CE."
+     "tekst": "Een passend beheer van het afval van het mengsel en/of de verpakking moet worden bepaald volgens de bepalingen van de richtllijn 2008/98/EC."
     },
     {
      "soort": "kop",
-     "tekst": "13.1 Méthodes de traitement des déchets"
+     "tekst": "13.1 Afvalverwerkingsmethoden"
     },
     {
      "soort": "alinea",
-     "tekst": "Ne pas déverser dans les égouts ni dans les cours d'eau. Déchets : La gestion des déchets se fait sans mettre en danger la santé humaine et sans nuire à l'environnement, et notamment sans créer de risque pour l'eau, l'air, le sol, la faune ou la flore. Recycler ou éliminer conformément aux législations en vigueur, de préférence par un collecteur ou une entreprise agréée. Ne pas contaminer le sol ou l'eau avec des déchets, ne pas procéder à leur élimination dans l'environnement. Emballages souillés : Vider complètement le récipient. Conserver l'étiquette sur le récipient. Remettre à un éliminateur agréé."
+     "tekst": "Niet in de rioleringen of de waterlopen lozen. Afval : Het afvalbeheer vindt plaats zonder de menselijke gezondheid of het milieu te schaden, en met name zonder gevaar op te leveren voor het water, de lucht, de bodem, de fauna of flora. Volgens de geldende wetgeving laten recycleren of vernietigen, bij voorkeur door een erkende inzamelaar of onderneming. De grond of het water niet met het afval vervuilen, deze niet vernietigen in het milieu. Vuile verpakkingen : De verpakking volledig legen. Het(De) etiket(ten) bewaren. Overhandigen aan een erkende vernietiger."
     }
    ]
   }
@@ -48326,174 +48322,243 @@ const VIB_PRODUCTEN = [
   "unNummers": [
    "UN1950"
   ],
-  "vibDatum": "01-07-2023",
+  "vibDatum": "03-02-2025",
   "verlopen": false,
-  "taal": "en",
+  "taal": "nl",
   "vibPdf": "vib/47374.pdf",
   "alleVibs": [
    {
     "pdf": "vib/47374.pdf",
-    "datum": "01-07-2023",
+    "datum": "03-02-2025",
     "verlopen": false,
-    "taal": "en"
+    "taal": "nl"
    }
   ],
   "artikelstatus": "active",
-  "status": "onzeker",
-  "problemen": [
-   "Onderdeel 8.2 niet gevonden",
-   "VIB lijkt niet Nederlands (Engels)"
-  ],
+  "status": "ok",
+  "problemen": [],
   "rubrieken": {
    "8": [
     {
-     "soort": "alinea",
-     "tekst": "The measures detailed below under \"Storage\" should be followed during handling in order to minimise risks to persons using the product in the workplace. Also, avoid contact or contamination of product with incompatible materials listed in Section 10."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Storage",
-     "tekst": "Store in a cool (below 30°C), well ventilated area. Protect from direct sunlight. Make sure that surrounding electrical devices and switches are suitable. Check containers and valves periodically for leaks. If you keep more than"
+     "soort": "kop",
+     "tekst": "8.2 Maatregelen ter beheersing van blootstelling"
     },
     {
      "soort": "alinea",
-     "tekst": "25kg of flammable gases, you are probably required to license the premises or notify your Dangerous Goods authority. If you have any doubts, we suggest you contact your Dangerous Goods authority in order to clarify your obligations. Check packaging - there may be further storage instructions on the label."
+     "tekst": "Passende technische maatregelen Geen aanvullende gegevens. Zie 7."
     },
     {
      "soort": "alinea",
-     "tekst": "The following Australian Standards will provide general advice regarding safety clothing and equipment:"
-    },
-    {
-     "soort": "veld",
-     "kopje": "Respiratory equipment",
-     "tekst": "AS/NZS 1715, Protective Gloves: AS 2161, Occupational Protective Clothing: AS/NZS 4501"
-    },
-    {
-     "soort": "veld",
-     "kopje": "set 2008, Industrial Eye Protection",
-     "tekst": "AS1336 and AS/NZS 1337, Occupational Protective Footwear: AS/NZS2210."
-    },
-    {
-     "soort": "tabel",
-     "rijen": [
-      [
-       "SWA Exposure Limits",
-       "TWA (mg/m3)",
-       "STEL (mg/m3)"
-      ],
-      [
-       "Heptane",
-       "1640",
-       "2050"
-      ]
-     ]
+     "tekst": "Individuele beschermingsmaatregelen, zoals persoonlijke beschermingsmiddelen"
     },
     {
      "soort": "alinea",
-     "tekst": "No special equipment is usually needed when occasionally handling small quantities. The following instructions are for bulk handling or where regular exposure in an occupational setting occurs without proper containment systems."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Ventilation",
-     "tekst": "This product should only be used in a well ventilated area. If natural ventilation is inadequate, use of a fan is suggested."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Eye Protection",
-     "tekst": "Eye protection such as protective glasses or goggles is recommended when this product is being used."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Skin Protection",
-     "tekst": "Prevent skin contact by wearing impervious gloves, clothes and, preferably, apron. Make sure that all skin areas are covered. See below for suitable material types."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Protective Material Types",
-     "tekst": "We suggest that protective clothing be made from the following materials: nitrile,"
+     "tekst": "Algemene beschermings- en gezondheidsmaatregelen: Geen poetsdoeken in de broekzakken meenemen die met het produkt doordrenkt zijn. Niet eten, drinken of roken tijdens gebruik. Neem kennis van de toegewezen grenswaarden voor blootstelling op de werkplek. Verwijderd houden van eet- en drinkwaren. Verontreinigde kleding onmiddellijk uittrekken. Vóór de pauze en aan het einde van werktijd handen wassen. Aanraking met de ogen en de huid vermijden."
     },
     {
      "soort": "alinea",
-     "tekst": "PE/EVAL."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Respirator",
-     "tekst": "Usually, no respirator is necessary when using this product. However, if you have any doubts consult the Australian Standard mentioned above."
+     "tekst": "Bescherming van de ademhalingswegen Bij onvoldoende ventilatie ademhalingsbescherming."
     },
     {
      "soort": "alinea",
-     "tekst": "Safety deluge showers should, if practical, be provided near to where this product is being handled commercially."
+     "tekst": "Bescherming van de handen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Beschermende handschoenen conform EN374."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Het handschoenmateriaal moet ondoorlatend en bestand zijn tegen het product / de stof / de bereiding. Kies handschoenmateriaal rekening houdend met de penetratietijden, de permeatiegraden en de degradatie."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Handschoenmateriaal"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "De keuze van een geschikte handschoen is niet alleen afhankelijk van het materiaal, maar ook van andere kwaliteitskenmerken en verschilt van fabrikant tot fabrikant. Aangezien het product uit meerdere stoffen is samengesteld, is de duurzaamheid van de handschoenmaterialen niet vooraf berekenbaar en moet derhalve vóór het gebruik worden getest."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Doordringingstijd van het handschoenmateriaal"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "De precieze penetratietijd kunt u te weten komen bij de handschoenfabrikant; houd er rekening mee."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bescherming van de ogen/het gezicht"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Veiligheidsbril met zijkapjes die voldoen aan EN166. Gebruik apparatuur voor oogbescherming die is getest en goedgekeurd volgens passende overheidsnormen zoals NIOSH (VS) of EN 166 (EU)."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Lichaamsbescherming:"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Draag geschikte beschermende arbeidskleding"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "De lichaamsbescherming moet worden gekozen afhankelijk van de producteigenschappen, de activiteit en de mogelijke blootstelling."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Beheersing van milieublootstelling Product niet in het riool laten komen. Explosiegevaar."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Risicobeheersmaatregelen De bedieners moeten voldoende worden geïnstrueerd."
     }
    ],
    "4": [
     {
-     "soort": "alinea",
-     "tekst": "General Information: You should call The Poisons Information Centre if you feel that you may have been poisoned, burned or irritated by this product. The number is 13 1126 from anywhere in Australia (0800 764 766 in New Zealand) and is available at all times. Have this SDS with you when you call."
+     "soort": "kop",
+     "tekst": "4.1 Beschrijving van de eerstehulpmaatregelen"
     },
     {
      "soort": "veld",
-     "kopje": "Inhalation",
-     "tekst": "First aid is not generally required. If in doubt, contact a Poisons Information Centre or a doctor."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Skin Contact",
-     "tekst": "Quickly and gently blot away excess liquid. Wash gently and thoroughly with warm water (use non-abrasive soap if necessary) for 10-20 minutes or until product is removed. Under running water, remove contaminated clothing, shoes and leather goods (e.g. watchbands and belts) and completely decontaminate them before reuse or discard. If irritation persists, repeat flushing and seek medical attention."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Eye Contact",
-     "tekst": "Quickly and gently blot material from eyes. No effects expected. If irritation does occur, flush contaminated eye(s) with lukewarm, gently flowing water for 5 minutes or until the product is removed. Obtain medical advice if irritation becomes painful or lasts more than a few minutes. Take special care if exposed person is wearing contact lenses."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Ingestion",
-     "tekst": "If swallowed, do NOT induce vomiting. Wash mouth with water and contact a Poisons Information"
+     "kopje": "· Algemene informatie · Na het inademen:",
+     "tekst": "Verontreinigde kleding onmiddellijk uittrekken."
     },
     {
      "soort": "alinea",
-     "tekst": "Centre, or call a doctor."
+     "tekst": "Frisse lucht toedienen; bij klachten arts ontbieden. Bij bewusteloosheid ligging en vervoer in stabiele zijligging."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Na huidcontact: Onmiddellijk met water en zeep afwassen en goed naspoelen. Wanneer de huid geïrriteerd blijft, een dokter raadplegen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Na oogcontact: Controleer en verwijder eventuele contactlenzen. De ogen gedurende verscheidene minuten onder stromend water afspoelen terwijl de oogspleet geopend blijft. Bij aanhoudende klachten een dokter raadplegen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Na inslikken: Mond spoelen met water Geen braken teweegbrengen en onmiddellijk medische hulp raadplegen. Indien spontaan braken optreedt, houd het hoofd onder de heupen om aspiratie te voorkomen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Informatie voor de arts: Bevat petroleumdestillaten - Zie sectie 11."
+    },
+    {
+     "soort": "kop",
+     "tekst": "4.2 Belangrijkste acute en uitgestelde symptomen en effecten Geen verdere relevante informatie verkrijgbaar."
+    },
+    {
+     "soort": "kop",
+     "tekst": "4.3 Vermelding van eventueel noodzakelijke onmiddellijke medische verzorging en speciale behandeling"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bij inslikking of bij braken, gevaar voor indringing in de longen."
     }
    ],
    "6": [
     {
-     "soort": "veld",
-     "kopje": "Accidental release",
-     "tekst": "This product is sold in small packages, and the accidental release from one of these is not usually a cause for concern. For minor spills, clean up, rinsing to sewer and put empty container in garbage. Although no special protective clothing is normally necessary because of occasional minor contact with this product, it is good practice to wear impermeable gloves when handling chemical products. In the event of a major spill, prevent spillage from entering drains or water courses and call emergency services."
+     "soort": "kop",
+     "tekst": "6.1 Persoonlijke voorzorgsmaatregelen, beschermingsmiddelen en noodprocedures"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bijzonder slipgevaar als gevolg van het uitgelopen/gemorste produkt. Houd ontstekingsbronnen uit de buurt - niet roken. Beschermende kleding aantrekken. Niet beschermde personen op afstand houden."
+    },
+    {
+     "soort": "kop",
+     "tekst": "6.2 Milieuvoorzorgsmaatregelen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Het product mag niet in onverdunde vorm in het riool of in waterlopen terechtkomen. Bij indringen in afvalwater of riolering moet de bevoegde instantie gewaarschuwd worden."
+    },
+    {
+     "soort": "kop",
+     "tekst": "6.3 Insluitings- en reinigingsmethoden en -materiaal"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Vloeibare bestanddelen met vloeistofbindend materiaal opnemen. Gebruik geen brandbare materialen zoals papieren handdoeken om gemorst product op te ruimen. In speciale tanks voor terugwinning of berging verzamelen. Voor voldoende ventilatie zorgen. Niet met water of waterachtige reinigingsmiddelen wegspoelen."
+    },
+    {
+     "soort": "kop",
+     "tekst": "6.4 Verwijzing naar andere rubrieken"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Informatie inzake veilig gebruik - zie hoofdstuk 7. Informatie inzake persoonlijke beschermingsuitrusting - zie hoofdstuk 8. Informatie inzake berging - zie hoofdstuk 13."
     }
    ],
    "5": [
     {
-     "soort": "veld",
-     "kopje": "Fire and Explosion Hazards",
-     "tekst": "The major hazard in fires is usually inhalation of heated and toxic or oxygen deficient (or both), fire gases. There is a moderate risk of an explosion from this product if commercial quantities are involved in a fire. Firefighters should take care and appropriate precautions. Vapours from this product are heavier than air and may accumulate in sumps, pits and other low-lying spaces, forming potentially explosive mixtures. They may also flash back considerable distances."
+     "soort": "kop",
+     "tekst": "5.1 Blusmiddelen"
     },
     {
      "soort": "alinea",
-     "tekst": "Fire decomposition products from this product may be toxic if inhaled. Take appropriate protective measures."
+     "tekst": "Geschikte blusmiddelen: CO2, bluspoeder of waterstraal. Grotere brand met waterstraal bestrijden of met schuim, dat tegen alcohol bestand is. Brandblusmaatregelen op omgeving afstemmen."
     },
     {
-     "soort": "veld",
-     "kopje": "Extinguishing Media",
-     "tekst": "In case of fire, use carbon dioxide, dry chemical, foam, water fog. Water fog or fine spray is the preferred medium for large fires. Try to contain spills, minimise spillage entering drains or water courses."
+     "soort": "alinea",
+     "tekst": "Blusmiddelen die uit veiligheidsoogpunt niet geschikt zijn: Krachtige waterstraal"
     },
     {
-     "soort": "veld",
-     "kopje": "Fire Fighting",
-     "tekst": "If a significant quantity of this product is involved in a fire, call the fire brigade. There is a danger of a violent reaction or explosion if significant quantities of this product are involved in a fire. Recommended personal protective equipment is full fire kit and breathing apparatus."
+     "soort": "kop",
+     "tekst": "5.2 Speciale gevaren die door de stof of het mengsel worden veroorzaakt"
     },
     {
-     "soort": "veld",
-     "kopje": "Flammability Class",
-     "tekst": "Flammable Category 2 (GHS); Highly Flammable (AS1940)."
+     "soort": "alinea",
+     "tekst": "Dampen zijn zwaarder dan lucht en kunnen een lange afstand afleggen en zich ophopen in laaggelegen gebieden. Ontsteking en/of terugslag kunnen optreden. Bij brand of verhitting zal een drukverhoging optreden en kan de houder barsten, met het risico van een daaropvolgende explosie. Bij verhitting of brand is het ontstaan van giftige gassen mogelijk."
+    },
+    {
+     "soort": "kop",
+     "tekst": "5.3 Advies voor brandweerlieden"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Speciale beschermende kleding: Adembeschermingsapparaat dragen dat niet afhankelijk is van de omgevingslucht. Volledig beschermende overall aantrekken. Ontploffings- en brandgassen niet inademen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Verdere gegevens"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "De aan gevaar blootgestelde tanks met watersproeistraal koelen. Het besmette bluswater afzonderlijk verzamelen, mag niet in de riolering terechtkomen."
     }
    ],
    "13": [
     {
-     "soort": "veld",
-     "kopje": "Disposal",
-     "tekst": "Dispose of small quantities and empty containers by wrapping with paper and putting in garbage. For larger quantities, if recycling or reclaiming is not possible, use a commercial waste disposal service. Do not puncture or incinerate aerosol cans, even when empty."
+     "soort": "kop",
+     "tekst": "13.1 Afvalverwerkingsmethoden"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Aanbeveling: Aanbevolen hiërarchie van controles: - Minimaliseer afval; - Hergebruik indien niet verontreinigd; - Recyclen, indien mogelijk; of - Veilige verwijdering (als al het andere faalt). Mag niet tesamen met huisvuil gestort worden of in de riolering terechtkomen. Vanwege recycling met afvalverwerkers contact opnemen. Gebruikte, aangetaste of verontreinigde producten kunnen als gevaarlijk afval worden ingedeeld. Wie gevaarlijk afval indeelt en het lot ervan bepaalt, moet gekwalificeerd zijn volgens de nationale en internationale wetgeving."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Europese afvalcatalogus"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Afvalsleutelnummers in overeenstemming met de Europese Afvalcatalogus (EAC) zijn gedefinieerd op basis van herkomst. Aangezien dit product in verschillende industrieën wordt gebruikt, kan de leverancier geen afvalsleutel verstrekken. Het afvalsleutelnummer moet worden bepaald in overleg met uw afvalverwerkingspartner of de verantwoordelijke autoriteit."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Niet gereinigde verpakkingen:"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Aanbeveling: Container blijft gevaarlijk als hij leeg is. Blijf alle voorzorgsmaatregelen in acht nemen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Afvalverwijdering volgens overheidsbepalingen. Containers, zelfs als ze \"leeg\" zijn, kunnen residuen bevatten die bij verhitting brandbare en/of gevaarlijke dampen kunnen ontwikkelen. Niet snijden, boren, slijpen, lassen of soortgelijke bewerkingen uitvoeren op of in de buurt van lege houders."
     }
    ]
   }
@@ -59718,189 +59783,192 @@ const VIB_PRODUCTEN = [
   "unNummers": [
    "UN0000"
   ],
-  "vibDatum": "19-12-2022",
+  "vibDatum": "17-11-2022",
   "verlopen": false,
-  "taal": "en",
+  "taal": "nl",
   "vibPdf": "vib/47473.pdf",
   "alleVibs": [
    {
     "pdf": "vib/47473.pdf",
-    "datum": "19-12-2022",
+    "datum": "17-11-2022",
     "verlopen": false,
-    "taal": "en"
+    "taal": "nl"
    }
   ],
   "artikelstatus": "active",
-  "status": "onzeker",
-  "problemen": [
-   "VIB lijkt niet Nederlands (Engels)"
-  ],
+  "status": "ok",
+  "problemen": [],
   "rubrieken": {
    "8": [
     {
      "soort": "kop",
-     "tekst": "8.2 Exposure controls."
+     "tekst": "8.2 Maatregelen ter beheersing van blootstelling."
     },
     {
      "soort": "alinea",
-     "tekst": "Measures of a technical nature: Provide adequate ventilation, which can be achieved by using good local exhaust-ventilation and a good general exhaust system."
+     "tekst": "Technische maatregelen: Zorg voor voldoende ventilatie. Waar moegelijk moet dit worden bereikt door middel van bronafzuiging en goede ruimtelijke ventilatie."
     },
     {
      "soort": "veld",
-     "kopje": "Concentration",
-     "tekst": "100 %"
-    },
-    {
-     "soort": "veld",
-     "kopje": "Uses",
-     "tekst": "Flocculant"
+     "kopje": "Concentratie gebruik:",
+     "tekst": "100 % Vlokmiddel"
     },
     {
      "soort": "alinea",
-     "tekst": "Breathing protection: If the recommended technical measures are observed, no individual protection equipment is necessary. Hand protection: If the product is handled correctly, no individual protection equipment is necessary. Eye protection: If the product is handled correctly, no individual protection equipment is necessary. Skin protection:"
+     "tekst": "Adembescherming: Indien voldaan wordt aan de aanbevolen technische voorzorgsmaatregelen, zijn persoonlijke beschermingsmiddelen niet vereist. Handbescherming: Indien het product correct gebruikt wordt, zijn persoonlijke beschermingsmiddelen niet vereist. Bescherming van de ogen: Indien het product correct gebruikt wordt, zijn persoonlijke beschermingsmiddelen niet vereist. Bescherming van de huid:"
     },
     {
      "soort": "veld",
-     "kopje": "PPE",
-     "tekst": "Work footwear."
+     "kopje": "PBM",
+     "tekst": "Werkschoenen"
     },
     {
      "soort": "veld",
-     "kopje": "Characteristics",
-     "tekst": "«CE» marking, category II."
+     "kopje": "Kenmerken",
+     "tekst": "CE-markering Categorie II."
     },
     {
      "soort": "veld",
-     "kopje": "CEN standards Maintenance: Observations:",
-     "tekst": "EN ISO 13287, EN 20347 This product adapts to the first user's foot shape. That is why, as well as for hygienic reasons, it should not be used by other people. Work footwear for professional use includes protection elements aimed at protecting users against any injury resulting from an accident"
+     "kopje": "CEN normen Onderhoud:",
+     "tekst": "EN ISO 13287, EN 20347 Dit schoeisel vormt zich naar de voet van de eerste gebruiker. Daarom, en om hygiënische redenen, is het aan te raden dat slechts één enkele persoon de werkschoenen gebruikt. De werkschoenen zijn bestemd voor professionele doeleinden en beschermt de gebruiker tegen fysieke"
+    },
+    {
+     "soort": "veld",
+     "kopje": "Opmerkingen",
+     "tekst": "letsels ten gevolge van ongevallen. Daarom moet men nagaan voor welk soort werk dit schoeisel geschikt is."
     }
    ],
    "4": [
     {
      "soort": "kop",
-     "tekst": "4.1 Description of first aid measures."
+     "tekst": "4.1 Beschrijving van de eerstehulpmaatregelen."
     },
     {
      "soort": "alinea",
-     "tekst": "In case of doubt or when symptoms of feeling unwell persist, get medical attention. Never administer anything orally to persons who are unconscious."
+     "tekst": "In geval van twijfel, of indien er symptomen van onpasselijkheid optreden, raadpleeg uw dokter. Verboden om personen die buiten bewustzijn zijn iets toe te dienen langs orale weg."
     },
     {
      "soort": "alinea",
-     "tekst": "Inhalation. Take the victim into open air; keep them warm and calm. If breathing is irregular or stops, perform artificial respiration."
+     "tekst": "Inademing. De patiënt in de buitenlucht brengen en warm houden. Inspanning vermijden. Als de patiënt niet of onregelmatig ademt, kunstmatige ademhaling toepassen."
     },
     {
      "soort": "alinea",
-     "tekst": "Eye contact."
+     "tekst": "Contact met de ogen. Gedurende tenminste 10 minuten grondig spoelen met zuiver stromend water, terwijl de ogen worden opengehouden. Een arts raadplegen. Sta niet toe dat de persoon over het aangedane oog wrijft."
     },
     {
      "soort": "alinea",
-     "tekst": "Wash eyes with plenty of clean and cool water for at least 10 minutes while pulling eyelids up, and seek medical assistance. Dont let the person to rub the affected eye."
+     "tekst": "Contact met de huid. Verontreinigde kleding uittrekken. De huid grondig wassen met water en zeep of een voor dit doel geschikt reinigingsmiddel gebruiken. GEEN oplosmiddelen of thinners gebruiken."
     },
     {
      "soort": "alinea",
-     "tekst": "Skin contact. Remove contaminated clothing. Wash skin vigorously with water and soap or a suitable skin cleaner. NEVER use solvents or thinners."
-    },
-    {
-     "soort": "alinea",
-     "tekst": "Ingestion. If accidentally ingested, seek immediate medical attention. Keep calm. NEVER induce vomiting."
+     "tekst": "Opname door de mond. Bij inslikken van het product onmiddellijk een arts raadplegen. Patiënt laten rusten. Braken NIET opwekken."
     },
     {
      "soort": "kop",
-     "tekst": "4.2 Most important symptoms and effects, both acute and delayed."
+     "tekst": "4.2 Belangrijkste acute en uitgestelde symptomen en effecten."
+    },
+    {
+     "soort": "veld",
+     "kopje": "Corrosief product",
+     "tekst": "het contact met de ogen of met de huid veroorzaakt brandwonden en de opneming of inademing van het product kan inwendige letsels veroorzaken. In dat geval is onmiddellijke medische hulp vereist."
     },
     {
      "soort": "alinea",
-     "tekst": "Corrosive Product, contact with eyes or skin can cause burns; ingestion or inhalation can cause internal damage, if this occurs immediate medical assistance is required. Contact with eyes may cause irreversible damage."
+     "tekst": "Contact met de ogen kan leiden tot onherstelbare schade."
     },
     {
      "soort": "kop",
-     "tekst": "4.3 Indication of any immediate medical attention and special treatment needed."
+     "tekst": "4.3 Vermelding van eventueel noodzakelijke onmiddellijke medische verzorging en speciale behandeling."
     },
     {
      "soort": "alinea",
-     "tekst": "Request immediate medical attention. Never administer anything orally to persons who are unconscious. Do not induce vomiting. If the person vomits, clear the respiratory tract. Cover the affected area with a dry sterile bandage. Protect the affected area from pressure or friction."
+     "tekst": "Verzoek onmiddellijk medische hulp. Verboden om personen die buiten bewustzijn zijn iets toe te dienen langs orale weg. Geen braken opwekken. Indien de persoon braakt, maak de ademhalingswegen vrij. Bedek de getroffen zone met een droog gesteriliseerd verband. Bescherm de getroffen zone tegen druk of wrijving."
     }
    ],
    "6": [
     {
-     "soort": "kop",
-     "tekst": "6.1 Personal precautions, protective equipment and emergency procedures."
-    },
-    {
      "soort": "alinea",
-     "tekst": "For exposure control and individual protection measures, see section 8."
+     "tekst": "MENGSEL."
     },
     {
      "soort": "kop",
-     "tekst": "6.2 Environmental precautions."
+     "tekst": "6.1 Persoonlijke voorzorgsmaatregelen, beschermingsmiddelen en noodprocedures."
     },
     {
      "soort": "alinea",
-     "tekst": "Product not classified as hazardous for the environment, avoid spillage as much as possible."
+     "tekst": "Neem de voorzorgsmaatregelen in acht, zoals beschreven in rubriek 8."
     },
     {
      "soort": "kop",
-     "tekst": "6.3 Methods and material for containment and cleaning up."
+     "tekst": "6.2 Milieuvoorzorgsmaatregelen."
     },
     {
      "soort": "alinea",
-     "tekst": "Contain and collect spillage with inert absorbent material (earth, sand, vermiculite, Kieselguhr...) and clean the area immediately with a suitable decontaminant. Deposit waste in closed and suitable containers for disposal, in compliance with local and national regulations (see section 13)."
+     "tekst": "Het product is niet als gevaarlijk voor het milieu ingedeeld. In de mate van het mogelijke elke vorm van lozing vermijden."
     },
     {
      "soort": "kop",
-     "tekst": "6.4 Reference to other sections."
+     "tekst": "6.3 Insluitings- en reinigingsmethoden en -materiaal."
     },
     {
      "soort": "alinea",
-     "tekst": "For exposure control and individual protection measures, see section 8. For later elimination of waste, follow the recommendations under section 13."
+     "tekst": "De geloosde stoffen inperken en verwijderen met inert absorberend materiaal (aarde, zand, vermiculiet, diatomeeënaarde...) en het oppervlak onmiddellijk reinigen met een geschikt ontsmettend middel. Deponeer de resten in afgesloten containers die geschikt zijn voor de verwijdering volgens de lokale en nationale regelgeving (zie paragraaf 13)."
+    },
+    {
+     "soort": "kop",
+     "tekst": "6.4 Verwijzing naar andere rubrieken."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Neem de voorzorgsmaatregelen in acht, zoals beschreven in rubriek 8. Voor later afvoeren van het product, volg de aanbevelingen van rubriek 13."
     }
    ],
    "5": [
     {
      "soort": "alinea",
-     "tekst": "The product is NOT classified as flammable, in case of fire the following measures should be taken:"
+     "tekst": "Het product is als ontvlambaar ingedeeld. In geval van brand, moeten de volgende stappen ondernomen worden:"
     },
     {
      "soort": "kop",
-     "tekst": "5.1 Extinguishing media."
+     "tekst": "5.1 Blusmiddelen."
     },
     {
      "soort": "alinea",
-     "tekst": "Suitable extinguishing media: Extinguisher powder or CO2. In case of more serious fires, also alcohol-resistant foam and water spray."
+     "tekst": "Geschikte blusmiddelen: Poederblussers of CO2. Bij grotere branden ook alcoholbestendig schuim en waternevel."
     },
     {
      "soort": "alinea",
-     "tekst": "Unsuitable extinguishing media: Do not use a direct stream of water to extinguish. In the presence of electrical voltage, you cannot use water or foam as extinguishing media."
+     "tekst": "Ongeschikte blusmiddelen: Bij het blussen niet een directe waterstraal gebruiken. In de buurt van elektrische spanning is het gebrek van water of schuim als blusmiddel onaanvaardbaar."
     },
     {
      "soort": "kop",
-     "tekst": "5.2 Special hazards arising from the substance or mixture."
+     "tekst": "5.2 Speciale gevaren die door de stof of het mengsel worden veroorzaakt."
     },
     {
      "soort": "alinea",
-     "tekst": "Special risks. Exposure to combustion or decomposition products can be harmful to your health."
+     "tekst": "Bijzondere risico's. Blootstelling aan afbraakproducten kan een gevaar voor de gezondheid opleveren."
     },
     {
      "soort": "kop",
-     "tekst": "5.3 Advice for firefighters."
+     "tekst": "5.3 Advies voor brandweerlieden."
     },
     {
      "soort": "alinea",
-     "tekst": "Use water to cool tanks, cisterns, or containers close to the heat source or fire. Take wind direction into account. Prevent the products used to fight the fire from going into drains, sewers, or waterways."
+     "tekst": "Koel de containers en verpakkingen die aan het vuur hebben blootgestaan met water. Houd rekening met de windrichting. Zorg ervoor dat het bluswater niet in het riool of oppervlaktewater terechtkomt."
     },
     {
      "soort": "alinea",
-     "tekst": "Fire protection equipment. According to the size of the fire, it may be necessary to use protective suits against the heat, individual breathing equipment, gloves, protective goggles or facemasks, and boots."
+     "tekst": "Brandbeschermingsmiddelen. Afhankelijk van de omvang van de brand kan het gebruik van beschermende kleding, ademhalingsapparatuur, handschoenen, veiligheidsbril of gezichtsmasker en laarzen noodzakelijk zijn."
     }
    ],
    "13": [
     {
      "soort": "kop",
-     "tekst": "13.1 Waste treatment methods."
+     "tekst": "13.1 Afvalverwerkingsmethoden."
     },
     {
      "soort": "alinea",
-     "tekst": "Do not dump into sewers or waterways. Waste and empty containers must be handled and eliminated according to current, local/national legislation. Follow the provisions of Directive 2008/98/EC regarding waste management."
+     "tekst": "Laat het product niet in het riool of oppervlaktewater terechtkomen. Restanten en lege verpakkingen afvoeren volgens de geldende plaatselijke/nationale wetgeving. Gelieve de bepalingen van de Richtlijn 2008/98/EG betreffende het beheer van afvalstoffen te volgen."
     }
    ]
   }
