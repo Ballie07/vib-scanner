@@ -49294,21 +49294,22 @@ const VIB_PRODUCTEN = [
    "UN2056"
   ],
   "vibDatum": "07-12-2021",
-  "verlopen": false,
+  "verlopen": true,
   "taal": "en",
   "vibPdf": "vib/5226.pdf",
   "alleVibs": [
    {
     "pdf": "vib/5226.pdf",
     "datum": "07-12-2021",
-    "verlopen": false,
+    "verlopen": true,
     "taal": "en"
    }
   ],
   "artikelstatus": "active",
   "status": "onzeker",
   "problemen": [
-   "VIB lijkt niet Nederlands (Engels)"
+   "VIB lijkt niet Nederlands (Engels)",
+   "VIB is verlopen"
   ],
   "rubrieken": {
    "8": [
@@ -49532,21 +49533,22 @@ const VIB_PRODUCTEN = [
    "UN2056"
   ],
   "vibDatum": "07-12-2021",
-  "verlopen": false,
+  "verlopen": true,
   "taal": "en",
   "vibPdf": "vib/5227.pdf",
   "alleVibs": [
    {
     "pdf": "vib/5227.pdf",
     "datum": "07-12-2021",
-    "verlopen": false,
+    "verlopen": true,
     "taal": "en"
    }
   ],
   "artikelstatus": "active",
   "status": "onzeker",
   "problemen": [
-   "VIB lijkt niet Nederlands (Engels)"
+   "VIB lijkt niet Nederlands (Engels)",
+   "VIB is verlopen"
   ],
   "rubrieken": {
    "8": [
@@ -49770,21 +49772,22 @@ const VIB_PRODUCTEN = [
    "UN2056"
   ],
   "vibDatum": "07-12-2021",
-  "verlopen": false,
+  "verlopen": true,
   "taal": "en",
   "vibPdf": "vib/5229.pdf",
   "alleVibs": [
    {
     "pdf": "vib/5229.pdf",
     "datum": "07-12-2021",
-    "verlopen": false,
+    "verlopen": true,
     "taal": "en"
    }
   ],
   "artikelstatus": "active",
   "status": "onzeker",
   "problemen": [
-   "VIB lijkt niet Nederlands (Engels)"
+   "VIB lijkt niet Nederlands (Engels)",
+   "VIB is verlopen"
   ],
   "rubrieken": {
    "8": [
@@ -50008,21 +50011,22 @@ const VIB_PRODUCTEN = [
    "UN2056"
   ],
   "vibDatum": "07-12-2021",
-  "verlopen": false,
+  "verlopen": true,
   "taal": "en",
   "vibPdf": "vib/5228.pdf",
   "alleVibs": [
    {
     "pdf": "vib/5228.pdf",
     "datum": "07-12-2021",
-    "verlopen": false,
+    "verlopen": true,
     "taal": "en"
    }
   ],
   "artikelstatus": "active",
   "status": "onzeker",
   "problemen": [
-   "VIB lijkt niet Nederlands (Engels)"
+   "VIB lijkt niet Nederlands (Engels)",
+   "VIB is verlopen"
   ],
   "rubrieken": {
    "8": [
@@ -50246,21 +50250,22 @@ const VIB_PRODUCTEN = [
    "UN2056"
   ],
   "vibDatum": "07-12-2021",
-  "verlopen": false,
+  "verlopen": true,
   "taal": "en",
   "vibPdf": "vib/5224.pdf",
   "alleVibs": [
    {
     "pdf": "vib/5224.pdf",
     "datum": "07-12-2021",
-    "verlopen": false,
+    "verlopen": true,
     "taal": "en"
    }
   ],
   "artikelstatus": "active",
   "status": "onzeker",
   "problemen": [
-   "VIB lijkt niet Nederlands (Engels)"
+   "VIB lijkt niet Nederlands (Engels)",
+   "VIB is verlopen"
   ],
   "rubrieken": {
    "8": [
@@ -50507,21 +50512,22 @@ const VIB_PRODUCTEN = [
    "UN2056"
   ],
   "vibDatum": "07-12-2021",
-  "verlopen": false,
+  "verlopen": true,
   "taal": "en",
   "vibPdf": "vib/5214.pdf",
   "alleVibs": [
    {
     "pdf": "vib/5214.pdf",
     "datum": "07-12-2021",
-    "verlopen": false,
+    "verlopen": true,
     "taal": "en"
    }
   ],
   "artikelstatus": "active",
   "status": "onzeker",
   "problemen": [
-   "VIB lijkt niet Nederlands (Engels)"
+   "VIB lijkt niet Nederlands (Engels)",
+   "VIB is verlopen"
   ],
   "rubrieken": {
    "8": [
