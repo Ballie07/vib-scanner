@@ -15069,7 +15069,7 @@ const VIB_PRODUCTEN = [
     "taal": "nl"
    }
   ],
-  "artikelstatus": "active",
+  "artikelstatus": "eventuate",
   "status": "ok",
   "problemen": [],
   "rubrieken": {
