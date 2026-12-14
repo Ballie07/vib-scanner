@@ -34109,6 +34109,363 @@ const VIB_PRODUCTEN = [
   }
  },
  {
+  "productId": 186,
+  "naam": "Pool Power chloortabletten 20 grams 5 kg",
+  "sku": "STKY-00000186",
+  "ean": [
+   "8717496960276"
+  ],
+  "foto": "https://storage.googleapis.com/stocky-project-production-managed/images/product/186/af5a0549.png",
+  "unNummers": [
+   "UN3077"
+  ],
+  "vibDatum": "07-06-2023",
+  "verlopen": false,
+  "taal": "nl",
+  "vibPdf": "vib/186.pdf",
+  "alleVibs": [
+   {
+    "pdf": "vib/186.pdf",
+    "datum": "07-06-2023",
+    "verlopen": false,
+    "taal": "nl"
+   }
+  ],
+  "artikelstatus": "active",
+  "status": "ok",
+  "problemen": [],
+  "rubrieken": {
+   "8": [
+    {
+     "soort": "kop",
+     "tekst": "8.2 Maatregelen ter beheersing van blootstelling"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Passende technische maatregelen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Gebruik van plaatselijke en algehele ventilatie."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Individuele beschermingsmaatregelen (persoonlijke beschermingsmiddelen)"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bescherming van de ogen/het gezicht"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Een bescherming voor de ogen/voor het gezicht dragen. (EN 166)."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bescherming van de handen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Beschermende handschoenen"
+    },
+    {
+     "soort": "tabel",
+     "rijen": [
+      [
+       "Materiaal",
+       "Materiaaldikte",
+       "Doorbraaktijd van het hand-schoenmateriaal"
+      ],
+      [
+       "PVC: polyvinylchloride",
+       "geen informatie beschikbaar",
+       "geen informatie beschikbaar"
+      ],
+      [
+       "NR: natuurlijke rubber, latex",
+       "geen informatie beschikbaar",
+       "geen informatie beschikbaar"
+      ]
+     ]
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Draag geschikte handschoenen. Geschikt zijn volgens EN 374 beproefde handschoenen tegen chemicaliën. Voor gebruik lekdichtheid/ondoordringbaarheid bepalen. Er wordt aangeraden om in geval van speciale applicaties de chemische bestendigheid van de boven genoemde veiligheidshandschoenen samen met de leverancier van de handschoenen na te gaan."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bescherming van het lichaam"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Beschermende kleding voor gebruik tegen vaste deeltjes. (EN 13832, EN 340, EN 14605)."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bescherming van de ademhalingsorganen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bij ontoereikende ventilatie een geschikte adembescherming dragen. Deeltjesfilterapparaat (EN 143)."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Beheersing van milieublootstelling"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Neem passende maatregelen om verspreiding in het milieu te voorkomen. Vermijden dat het product in afvoerkanalen, oppervlaktewater of grondwater terechtkomt."
+    }
+   ],
+   "4": [
+    {
+     "soort": "kop",
+     "tekst": "4.1 Beschrijving van de eerstehulpmaatregelen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Algemene opmerkingen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Zelfbescherming voor de eerstehulpverlener. Slachtoffer uit de gevarenzone verwijderen en neerleggen. Laat het slachtoffer niet onbeheerd achter. Verontreinigde kleding onmiddellijk uittrekken. Bij twijfel of bij aanhoudende symptomen een arts raadplegen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bij inademing"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "In de frisse lucht brengen en laten rusten in een houding die het ademen vergemakkelijkt. Bij onregelmatige ademhaling of ademstilstand direct een arts raadplegen en eerste hulp toedienen. In geval van irritatie aan de luchtwegen, een arts raadplegen. Bij twijfel of bij aanhoudende symptomen een arts raadplegen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bij huidcontact"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Na aanraking met de huid, alle besmette kleding onmiddellijk uittrekken en de huid onmiddellijk was-sen met veel water en zeep. Onmiddellijk een arts raadplegen. Veroorzaakt slecht genezende wonden."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bij oogcontact"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Contactlenzen verwijderen, indien mogelijk. Blijven spoelen."
+    },
+    {
+     "soort": "veld",
+     "kopje": "Bij aanhoudende oogirritatie",
+     "tekst": "een arts raadplegen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bij inslikken"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Meteen mond uitspoelen en veel water drinken. GEEN braken opwekken. In elk geval een arts raadplegen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Informatie voor de arts"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Geen."
+    },
+    {
+     "soort": "kop",
+     "tekst": "4.2 Belangrijkste acute en uitgestelde symptomen en effecten"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Hoesten, pijn, verstikking en ademhalingsmoeilijkheden."
+    },
+    {
+     "soort": "kop",
+     "tekst": "4.3 Vermelding van eventueel noodzakelijke onmiddellijke medische verzorging en speciale"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "behandeling Symptomen kunnen zich pas na enkele uren voordoen; daarom is medische observatie tot 48 uur na de blootstelling nodig."
+    }
+   ],
+   "6": [
+    {
+     "soort": "kop",
+     "tekst": "6.1 Persoonlijke voorzorgsmaatregelen, beschermingsmiddelen en noodprocedures"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Voor andere personen dan de hulpdiensten"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Personen in veiligheid brengen. De getroffen zone ventileren. Contact met de ogen, de huid of de kleding vermijden. Stof niet inademen. Tegengaan van stofvorming. Alle ontstekingsbronnen wegnemen als dat veilig gedaan kan worden. Het dragen van passende beschermingsmiddelen (met inbegrip van de persoonlijke beschermings-middelen in rubriek 8 van het veiligheidsinformatieblad) om besmetting van de huid, de ogen en de ei-gen kleding te voorkomen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Voor de hulpdiensten"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Ademhalingsapparatuur dragen bij blootstelling aan dampen/stofdeeltjes/aërosols/gassen."
+    },
+    {
+     "soort": "kop",
+     "tekst": "6.2 Milieuvoorzorgsmaatregelen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Stof met sproeiwater neerslaan. Vermijden dat het product in afvoerkanalen, oppervlaktewater of grondwater terechtkomt. Verontreinigd waswater terughouden en verwijderen. Laat de verantwoordelijke autoriteit waarschuwen als de stof in het water of in het riool terecht is ge-komen."
+    },
+    {
+     "soort": "kop",
+     "tekst": "6.3 Insluitings- en reinigingsmethoden en -materiaal"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Advies over hoe het gemorste product moet worden ingesloten"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Mechanisch opnemen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Advies over hoe het gemorste product moet worden opgeruimd"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Mechanisch opnemen. Gelekte/gemorste stof opruimen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Andere informatie met betrekking tot het lozen of vrijkomen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "In geschikte behouders voor verwijdering brengen. De getroffen zone ventileren."
+    },
+    {
+     "soort": "kop",
+     "tekst": "6.4 Verwijzing naar andere rubrieken"
+    },
+    {
+     "soort": "veld",
+     "kopje": "Gevaarlijke verbrandingsproducten",
+     "tekst": "zie rubriek 5."
+    },
+    {
+     "soort": "veld",
+     "kopje": "Persoonlijke beschermingsmiddelen",
+     "tekst": "zie rubriek 8."
+    },
+    {
+     "soort": "veld",
+     "kopje": "Chemisch op elkaar inwerkende materialen",
+     "tekst": "zie rubriek 10."
+    },
+    {
+     "soort": "veld",
+     "kopje": "Instructies voor verwijdering",
+     "tekst": "zie rubriek 13."
+    }
+   ],
+   "5": [
+    {
+     "soort": "kop",
+     "tekst": "5.1 Blusmiddelen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Geschikte blusmiddelen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "water in overschot"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Ongeschikte blusmiddelen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Alle behalve water"
+    },
+    {
+     "soort": "kop",
+     "tekst": "5.2 Speciale gevaren die door de stof of het mengsel worden veroorzaakt"
+    },
+    {
+     "soort": "veld",
+     "kopje": "Gevaarlijke ontledingsproducten",
+     "tekst": "Rubriek 10."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Stofafzettingen kunnen zich op alle oppervlakken in een bedrijfsruimte ophopen. Oxiderende eigenschap."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Gevaarlijke verbrandingsproducten"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "stikstofoxiden (NOx), koolstofmonoxide (CO), kooldioxide (CO2), waterstofchloride (HCl), chloor (Cl2), Chloordioxide"
+    },
+    {
+     "soort": "kop",
+     "tekst": "5.3 Advies voor brandweerlieden"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Niet brandbaar. Brandbestrijdingsmaatregelen op de omgeving afstemmen. Recipiënten met een waterstraal koel houden. In geval van brand en/of explosie inademen van rook vermijden. Bluswater niet in riolering of oppervlaktewater laten vloeien. Gecontamineerd bluswater apart verzamelen. Met normale voorzorgen vanaf een redelijke afstand blussen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Speciaal beschermde uitrusting voor brandweerlieden"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "beschermende pakken tegen chemicaliën, draag onafhankelijke ademhalingsapparatuur"
+    }
+   ],
+   "13": [
+    {
+     "soort": "kop",
+     "tekst": "13.1 Afvalverwerkingsmethoden"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Deze stof en de verpakking als gevaarlijk afval afvoeren. Inhoud/verpakking afvoeren overeenkomstig de plaatselijke/regionale/nationale/internationale voor-schriften."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Informatie betreffende afvalwaterlozing"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Afval niet in de gootsteen werpen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Afvalbehandeling van containers/verpakkingen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Volledig geleegde verpakkingen kunnen worden gerecycleerd. Gecontamineerde verpakkingen zijn te behandelen zoals de stof zelf."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Opmerkingen Let alstublieft op de relevante nationale of regionale bepalingen."
+    }
+   ]
+  }
+ },
+ {
   "productId": 31,
   "naam": "Pool Power chloortabletten 200 grams 1 kg",
   "sku": "STKY-00000031",
@@ -34127,6 +34484,280 @@ const VIB_PRODUCTEN = [
   "alleVibs": [
    {
     "pdf": "vib/31.pdf",
+    "datum": "26-08-2024",
+    "verlopen": false,
+    "taal": "nl"
+   }
+  ],
+  "artikelstatus": "active",
+  "status": "ok",
+  "problemen": [],
+  "rubrieken": {
+   "8": [
+    {
+     "soort": "kop",
+     "tekst": "8.2 Maatregelen ter beheersing van blootstelling"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Passende technische maatregelen Gebruik van plaatselijke en algehele ventilatie."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Individuele beschermingsmaatregelen (persoonlijke beschermingsmiddelen)"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bescherming van de ogen/het gezicht Een bescherming voor de ogen/voor het gezicht dragen. (EN 166)"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bescherming van de handen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Beschermende handschoenen"
+    },
+    {
+     "soort": "tabel",
+     "rijen": [
+      [
+       "Materiaal",
+       "Materiaaldikte",
+       "Doorbraaktijd van het hand-schoenmateriaal"
+      ],
+      [
+       "PVC: polyvinylchloride",
+       "geen informatie beschikbaar",
+       "geen informatie beschikbaar"
+      ],
+      [
+       "NR: natuurlijke rubber, latex",
+       "geen informatie beschikbaar",
+       "geen informatie beschikbaar"
+      ]
+     ]
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Draag geschikte handschoenen. Geschikt zijn volgens EN 374 beproefde handschoenen tegen chemicaliën. Voor gebruik lekdichtheid/ondoordringbaarheid bepalen. Er wordt aangeraden om in geval van speciale applicaties de chemische bestendigheid van de boven genoemde veiligheidshandschoenen samen met de leverancier van de handschoenen na te gaan."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bescherming van het lichaam Beschermende kleding voor gebruik tegen vaste deeltjes. (EN 13832, EN 340, EN 14605)."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bescherming van de ademhalingsorganen Bij ontoereikende ventilatie een geschikte adembescherming dragen. (EN 136, EN 140, EN 14387, EN 143, EN 149)."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Beheersing van milieublootstelling Neem passende maatregelen om verspreiding in het milieu te voorkomen. Vermijden dat het product in afvoerkanalen, oppervlaktewater of grondwater terechtkomt."
+    }
+   ],
+   "4": [
+    {
+     "soort": "kop",
+     "tekst": "4.1 Beschrijving van de eerstehulpmaatregelen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Algemene opmerkingen Zelfbescherming voor de eerstehulpverlener. Slachtoffer uit de gevarenzone verwijderen en neerleggen. Laat het slachtoffer niet onbeheerd achter. Verontreinigde kleding onmiddellijk uittrekken. Bij twijfel of bij aanhoudende symptomen een arts raadplegen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bij inademing In de frisse lucht brengen en laten rusten in een houding die het ademen vergemakkelijkt. Bij onregelmatige ademhaling of ademstilstand direct een arts raadplegen en eerste hulp toedienen. In geval van irritatie aan de luchtwegen, een arts raadplegen. Bij twijfel of bij aanhoudende symptomen een arts raadplegen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bij huidcontact Na aanraking met de huid, alle besmette kleding onmiddellijk uittrekken en de huid onmiddellijk was-sen met veel water en zeep. Onmiddellijk een arts raadplegen. Veroorzaakt slecht genezende wonden."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bij oogcontact Contactlenzen verwijderen, indien mogelijk. Blijven spoelen."
+    },
+    {
+     "soort": "veld",
+     "kopje": "Bij aanhoudende oogirritatie",
+     "tekst": "een arts raadplegen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bij inslikken Meteen mond uitspoelen en veel water drinken. GEEN braken opwekken. In elk geval een arts raadplegen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Informatie voor de arts Geen."
+    },
+    {
+     "soort": "kop",
+     "tekst": "4.2 Belangrijkste acute en uitgestelde symptomen en effecten"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Hoesten, pijn, verstikking en ademhalingsmoeilijkheden."
+    },
+    {
+     "soort": "kop",
+     "tekst": "4.3 Vermelding van eventueel noodzakelijke onmiddellijke medische verzorging en speciale"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "behandeling Symptomen kunnen zich pas na enkele uren voordoen; daarom is medische observatie tot 48 uur na de blootstelling nodig."
+    }
+   ],
+   "6": [
+    {
+     "soort": "kop",
+     "tekst": "6.1 Persoonlijke voorzorgsmaatregelen, beschermingsmiddelen en noodprocedures"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Voor andere personen dan de hulpdiensten Personen in veiligheid brengen. De getroffen zone ventileren. Contact met de ogen, de huid of de kleding vermijden. Stof niet inademen. Tegengaan van stofvorming. Alle ontstekingsbronnen wegnemen als dat veilig gedaan kan worden."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Het dragen van passende beschermingsmiddelen (met inbegrip van de persoonlijke beschermings-middelen in rubriek 8 van het veiligheidsinformatieblad) om besmetting van de huid, de ogen en de ei-gen kleding te voorkomen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Voor de hulpdiensten Ademhalingsapparatuur dragen bij blootstelling aan dampen/stofdeeltjes/aërosols/gassen."
+    },
+    {
+     "soort": "kop",
+     "tekst": "6.2 Milieuvoorzorgsmaatregelen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Stof met sproeiwater neerslaan. Vermijden dat het product in afvoerkanalen, oppervlaktewater of grondwater terechtkomt. Verontreinigd waswater terughouden en verwijderen. Laat de verantwoordelijke autoriteit waarschuwen als de stof in het water of in het riool terecht is ge-komen."
+    },
+    {
+     "soort": "kop",
+     "tekst": "6.3 Insluitings- en reinigingsmethoden en -materiaal"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Advies over hoe het gemorste product moet worden ingesloten Mechanisch opnemen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Advies over hoe het gemorste product moet worden opgeruimd Mechanisch opnemen. Gelekte/gemorste stof opruimen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Andere informatie met betrekking tot het lozen of vrijkomen In geschikte behouders voor verwijdering brengen. De getroffen zone ventileren."
+    },
+    {
+     "soort": "kop",
+     "tekst": "6.4 Verwijzing naar andere rubrieken"
+    },
+    {
+     "soort": "veld",
+     "kopje": "Gevaarlijke verbrandingsproducten",
+     "tekst": "zie rubriek 5."
+    },
+    {
+     "soort": "veld",
+     "kopje": "Persoonlijke beschermingsmiddelen",
+     "tekst": "zie rubriek 8."
+    },
+    {
+     "soort": "veld",
+     "kopje": "Chemisch op elkaar inwerkende materialen",
+     "tekst": "zie rubriek 10."
+    },
+    {
+     "soort": "veld",
+     "kopje": "Instructies voor verwijdering",
+     "tekst": "zie rubriek 13."
+    }
+   ],
+   "5": [
+    {
+     "soort": "kop",
+     "tekst": "5.1 Blusmiddelen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Geschikte blusmiddelen water in overschot"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Ongeschikte blusmiddelen Alle behalve water"
+    },
+    {
+     "soort": "kop",
+     "tekst": "5.2 Speciale gevaren die door de stof of het mengsel worden veroorzaakt"
+    },
+    {
+     "soort": "veld",
+     "kopje": "Gevaarlijke ontledingsproducten",
+     "tekst": "Rubriek 10."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Stofafzettingen kunnen zich op alle oppervlakken in een bedrijfsruimte ophopen. Oxiderende eigenschap."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Gevaarlijke verbrandingsproducten stikstofoxiden (NOx), koolstofmonoxide (CO), kooldioxide (CO2), waterstofchloride (HCl), chloor (Cl2), Chloordioxide"
+    },
+    {
+     "soort": "kop",
+     "tekst": "5.3 Advies voor brandweerlieden"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Niet brandbaar. Brandbestrijdingsmaatregelen op de omgeving afstemmen. Recipiënten met een waterstraal koel houden. In geval van brand en/of explosie inademen van rook vermijden. Bluswater niet in riolering of oppervlaktewater laten vloeien. Gecontamineerd bluswater apart verzamelen. Met normale voorzorgen vanaf een redelijke afstand blussen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Speciaal beschermde uitrusting voor brandweerlieden beschermende pakken tegen chemicaliën, draag onafhankelijke ademhalingsapparatuur"
+    }
+   ],
+   "13": [
+    {
+     "soort": "kop",
+     "tekst": "13.1 Afvalverwerkingsmethoden"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Deze stof en de verpakking als gevaarlijk afval afvoeren."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Informatie betreffende afvalwaterlozing Afval niet in de gootsteen werpen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Afvalbehandeling van containers/verpakkingen Volledig geleegde verpakkingen kunnen worden gerecycleerd. Gecontamineerde verpakkingen zijn te behandelen zoals de stof zelf."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Opmerkingen Let alstublieft op de relevante nationale of regionale bepalingen."
+    }
+   ]
+  }
+ },
+ {
+  "productId": 32,
+  "naam": "Pool Power chloortabletten 200 grams 5 kg",
+  "sku": "STKY-00000032",
+  "ean": [
+   "3273961895320",
+   "8717496960245"
+  ],
+  "foto": "https://storage.googleapis.com/stocky-project-production-managed/images/product/32/af5a0532_1.png",
+  "unNummers": [
+   "UN3077"
+  ],
+  "vibDatum": "26-08-2024",
+  "verlopen": false,
+  "taal": "nl",
+  "vibPdf": "vib/32.pdf",
+  "alleVibs": [
+   {
+    "pdf": "vib/32.pdf",
     "datum": "26-08-2024",
     "verlopen": false,
     "taal": "nl"
