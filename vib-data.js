@@ -46107,238 +46107,205 @@ const VIB_PRODUCTEN = [
   "unNummers": [
    "UN1133"
   ],
-  "vibDatum": "25-09-2023",
+  "vibDatum": "05-01-2026",
   "verlopen": false,
-  "taal": "en",
+  "taal": "nl",
   "vibPdf": "vib/1493.pdf",
   "alleVibs": [
    {
     "pdf": "vib/1493.pdf",
-    "datum": "25-09-2023",
+    "datum": "05-01-2026",
     "verlopen": false,
-    "taal": "en"
+    "taal": "nl"
    }
   ],
   "artikelstatus": "active",
-  "status": "onzeker",
-  "problemen": [
-   "VIB lijkt niet Nederlands (Engels)"
-  ],
+  "status": "ok",
+  "problemen": [],
   "rubrieken": {
    "8": [
     {
      "soort": "kop",
-     "tekst": "8.2 Exposure controls"
+     "tekst": "8.2 Maatregelen ter beheersing van blootstelling"
     },
     {
      "soort": "kop",
-     "tekst": "8.2.1 Appropriate engineering controls"
+     "tekst": "8.2.1 Passende technische maatregelen"
     },
     {
      "soort": "alinea",
-     "tekst": "Appropriate engineering controls: Ensure good ventilation of the work station. Emergency safety showers should be available in the immediate vicinity of any potential exposure. Eyewash station."
+     "tekst": "Zorg voor goede ventilatie van de werkplek. In de onmiddellijke nabijheid van plaatsen met kans op blootstelling moeten nooddouches beschikbaar zijn. Oogdouche."
     },
     {
      "soort": "kop",
-     "tekst": "8.2.2 Personal protection equipment"
+     "tekst": "8.2.2 Persoonlijke beschermingsmiddelen"
     },
     {
      "soort": "alinea",
-     "tekst": "8.2.2.1. Eye and face protection Eye protection: Safety glasses with side shields"
+     "tekst": "8.2.2.1. Bescherming van de ogen en het gezicht"
+    },
+    {
+     "soort": "veld",
+     "kopje": "Oogbescherming",
+     "tekst": "veiligheidsbril met zijschermen"
     },
     {
      "soort": "alinea",
-     "tekst": "8.2.2.2. Skin protection"
+     "tekst": "8.2.2.2. Bescherming van de huid"
+    },
+    {
+     "soort": "veld",
+     "kopje": "Huid- en lichaamsbescherming",
+     "tekst": "draag geschikte beschermende kleding"
+    },
+    {
+     "soort": "veld",
+     "kopje": "Handbescherming",
+     "tekst": "beschermende handschoenen"
     },
     {
      "soort": "alinea",
-     "tekst": "Skin and body protection: Wear suitable protective clothing"
-    },
-    {
-     "soort": "alinea",
-     "tekst": "Hand protection: Protective gloves"
-    },
-    {
-     "soort": "alinea",
-     "tekst": "8.2.2.3. Respiratory protection"
-    },
-    {
-     "soort": "alinea",
-     "tekst": "Respiratory protection: In case of insufficient ventilation, wear suitable respiratory equipment"
-    },
-    {
-     "soort": "alinea",
-     "tekst": "8.2.2.4. Thermal hazards No additional information available"
+     "tekst": "8.2.2.3. Bescherming van de ademhalingswegen Bij ontoereikende ventilatie een geschikte ademhalingsbescherming dragen 8.2.2.4. Thermische gevaren Geen aanvullende informatie beschikbaar"
     },
     {
      "soort": "kop",
-     "tekst": "8.2.3 Environmental exposure controls"
+     "tekst": "8.2.3 Beheersing van milieublootstelling"
     },
     {
      "soort": "alinea",
-     "tekst": "Environmental exposure controls: Avoid release to the environment."
+     "tekst": "Voorkom lozing in het milieu."
     }
    ],
    "4": [
     {
      "soort": "kop",
-     "tekst": "4.1 Description of first aid measures"
+     "tekst": "4.1 Beschrijving van de eerstehulpmaatregelen"
     },
     {
      "soort": "veld",
-     "kopje": "First-aid measures general",
-     "tekst": "Call a poison center or a doctor if you feel unwell."
+     "kopje": "Algemene eerstehulpmaatregelen",
+     "tekst": "Bij onwel voelen een antigifcentrum of een arts raadplegen."
     },
     {
      "soort": "veld",
-     "kopje": "First-aid measures after inhalation",
-     "tekst": "Remove person to fresh air and keep comfortable for breathing. If necessary seek medical advice."
+     "kopje": "Eerste hulp na inademing",
+     "tekst": "De persoon in de frisse lucht brengen en ervoor zorgen dat deze gemakkelijk kan ademen. Indien nodig medisch advies inwinnen."
     },
     {
      "soort": "veld",
-     "kopje": "First-aid measures after skin contact",
-     "tekst": "Take off immediately all contaminated clothing. Wash immediately with plenty of soap and water. Wash contaminated clothing before reuse. If skin irritation occurs: Call a POISON CENTER/doctor."
+     "kopje": "Eerste hulp na contact met de huid",
+     "tekst": "Verontreinigde kleding onmiddellijk uittrekken. Onmiddellijk met veel water en zeep wassen. Verontreinigde kleding wassen alvorens deze opnieuw te gebruiken. Bij huidirritatie: een ANTIGIFCENTRUM/arts raadplegen."
     },
     {
      "soort": "veld",
-     "kopje": "First-aid measures after eye contact",
-     "tekst": "Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing. If eye irritation persists: Get medical advice/attention."
+     "kopje": "Eerste hulp na contact met de ogen",
+     "tekst": "Voorzichtig afspoelen met water gedurende een aantal minuten. Contactlenzen verwijderen, indien mogelijk. Blijven spoelen. Bij aanhoudende oogirritatie: een arts raadplegen."
     },
     {
      "soort": "veld",
-     "kopje": "First-aid measures after ingestion",
-     "tekst": "Rinse mouth out with water. Call a poison center or a doctor if you feel unwell. Never give anything by mouth to an unconscious person."
+     "kopje": "Eerste hulp na inslikken",
+     "tekst": "De mond met water spoelen. Bij onwel voelen een antigifcentrum of een arts raadplegen. Nooit iets via de mond toedienen aan een bewusteloze persoon."
     },
     {
      "soort": "kop",
-     "tekst": "4.2 Most important symptoms and effects, both acute and delayed"
+     "tekst": "4.2 Belangrijkste acute en uitgestelde symptomen en effecten"
     },
     {
      "soort": "veld",
-     "kopje": "Symptoms/effects",
-     "tekst": "Causes serious eye irritation. May cause drowsiness or dizziness."
+     "kopje": "Symptomen/effecten",
+     "tekst": "Veroorzaakt ernstige oogirritatie. Kan slaperigheid of duizeligheid veroorzaken."
     },
     {
      "soort": "kop",
-     "tekst": "4.3 Indication of any immediate medical attention and special treatment needed"
+     "tekst": "4.3 Vermelding van de vereiste onmiddellijke medische verzorging en speciale behandeling"
     },
     {
      "soort": "alinea",
-     "tekst": "Treat symptomatically."
+     "tekst": "Symptomatisch behandelen."
     }
    ],
    "6": [
     {
      "soort": "kop",
-     "tekst": "6.1 Personal precautions, protective equipment and emergency procedures"
+     "tekst": "6.1 Persoonlijke voorzorgsmaatregelen, beschermingsmiddelen en noodprocedures"
     },
     {
      "soort": "kop",
-     "tekst": "6.1.1 For non-emergency personnel"
+     "tekst": "6.1.1 Voor andere personen dan de hulpdiensten"
     },
     {
      "soort": "veld",
-     "kopje": "Emergency procedures",
-     "tekst": "Evacuate personnel to a safe area. Ventilate spillage area. No open flames, no sparks, and no smoking. Avoid breathing dust/fume/gas/mist/vapours/spray. Avoid contact with skin and eyes. Do not eat and do not drink during use. Wash hands thoroughly after handling."
+     "kopje": "Noodprocedures",
+     "tekst": "Personeel naar een veilige plaats evacueren. Ventileer de ruimte waar gemorst is. Geen open vuur, geen vonken en niet roken. Inademing van stof/rook/gas/nevel/damp/spuitnevel vermijden. Contact met de huid en de ogen vermijden. Niet eten of drinken tijdens gebruik. Na het werken met dit product de handen grondig wassen."
     },
     {
      "soort": "kop",
-     "tekst": "6.1.2 For emergency responders"
+     "tekst": "6.1.2 Voor de hulpdiensten"
     },
     {
      "soort": "veld",
-     "kopje": "Protective equipment",
-     "tekst": "Do not attempt to take action without suitable protective equipment. For further information refer to section 8: \"Exposure controls/personal protection\"."
-    },
-    {
-     "soort": "kop",
-     "tekst": "6.2 Environmental precautions"
-    },
-    {
-     "soort": "alinea",
-     "tekst": "Avoid release to the environment. Prevent from entering sewers, basements and workpits, or any place where its accumulation can be dangerous."
-    },
-    {
-     "soort": "kop",
-     "tekst": "6.3 Methods and material for containment and cleaning up"
-    },
-    {
-     "soort": "veld",
-     "kopje": "Methods for cleaning up",
-     "tekst": "Absorb with liquid-binding material (e.g. sand, diatomaceous earth, acid- or universal binding agents). Notify authorities if product enters sewers or public waters."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Other information",
-     "tekst": "Dispose of materials or solid residues at an authorized site."
-    },
-    {
-     "soort": "kop",
-     "tekst": "6.4 Reference to other sections"
-    },
-    {
-     "soort": "alinea",
-     "tekst": "For further information refer to section 13."
+     "kopje": "Beschermingsmiddelen",
+     "tekst": "Niet ingrijpen zonder geschikte beschermingsmiddelen. Zie voor meer informatie"
     }
    ],
    "5": [
     {
      "soort": "kop",
-     "tekst": "5.1 Extinguishing media"
+     "tekst": "5.1 Blusmiddelen"
     },
     {
      "soort": "veld",
-     "kopje": "Suitable extinguishing media",
-     "tekst": "Dry powder. Foam. Carbon dioxide (CO2). dry sand."
+     "kopje": "Geschikte blusmiddelen",
+     "tekst": "Bluspoeder. Schuim. Kooldioxide (CO2). Droog zand."
     },
     {
      "soort": "veld",
-     "kopje": "Unsuitable extinguishing media",
-     "tekst": "High volume water jet."
+     "kopje": "Ongeschikte blusmiddelen",
+     "tekst": "Krachtige waterstraal."
     },
     {
      "soort": "kop",
-     "tekst": "5.2 Special hazards arising from the substance or mixture"
+     "tekst": "5.2 Speciale gevaren die door de stof of het mengsel worden veroorzaakt"
     },
     {
      "soort": "veld",
-     "kopje": "Fire hazard",
-     "tekst": "Highly flammable liquid and vapour. In the event of thermal decomposition : Carbon oxides (CO, CO2). Nitrogen oxides."
+     "kopje": "Brandgevaar",
+     "tekst": "Licht ontvlambare vloeistof en damp. Bij thermische ontleding: koolstofoxiden (CO, CO2). Stikstofoxiden."
     },
     {
      "soort": "veld",
-     "kopje": "Hazardous decomposition products in case of fire",
-     "tekst": "Toxic fumes may be released."
+     "kopje": "Gevaarlijke ontledingsproducten bij brand",
+     "tekst": "Er kunnen giftige dampen vrijkomen."
     },
     {
      "soort": "kop",
-     "tekst": "5.3 Advice for firefighters"
+     "tekst": "5.3 Advies voor brandweerlieden"
     },
     {
      "soort": "veld",
-     "kopje": "Firefighting instructions",
-     "tekst": "Evacuate personnel to a safe area. Move containers from fire area if it can be done without personal risk. Cool down the containers exposed to heat with a water spray. Stay upwind/keep distance from source."
+     "kopje": "Brandbestrijdingsinstructies",
+     "tekst": "Personeel naar een veilige plaats evacueren. Verpakkingen uit de brandzone verplaatsen als dit zonder persoonlijk risico kan. Aan hitte blootgestelde verpakkingen koelen met waternevel. Bovenwinds blijven/afstand houden van de bron."
     },
     {
      "soort": "veld",
-     "kopje": "Protection during firefighting",
-     "tekst": "Do not attempt to take action without suitable protective equipment. Self-contained breathing apparatus. Complete protective clothing. Ensure good ventilation of the work station."
+     "kopje": "Bescherming tijdens brandbestrijding",
+     "tekst": "Niet ingrijpen zonder geschikte beschermingsmiddelen. Onafhankelijk ademhalingsapparaat. Volledig beschermende kleding. Zorg voor goede ventilatie van de werkplek."
     }
    ],
    "13": [
     {
      "soort": "kop",
-     "tekst": "13.1 Waste treatment methods"
+     "tekst": "13.1 Afvalverwerkingsmethoden"
     },
     {
      "soort": "veld",
-     "kopje": "Waste treatment methods",
-     "tekst": "Dispose of contents/container in accordance with licensed collector’s sorting instructions."
+     "kopje": "Afvalverwerkingsmethoden",
+     "tekst": "Inhoud/verpakking afvoeren volgens de sorteerinstructies van een erkende inzamelaar."
     },
     {
      "soort": "veld",
-     "kopje": "Additional information",
-     "tekst": "Flammable vapours may accumulate in the container."
+     "kopje": "Aanvullende informatie",
+     "tekst": "In de verpakking kunnen zich ontvlambare dampen ophopen."
     }
    ]
   }
