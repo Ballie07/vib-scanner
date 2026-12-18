@@ -18788,61 +18788,84 @@ const VIB_PRODUCTEN = [
   "unNummers": [
    "UN1950"
   ],
-  "vibDatum": "08-05-2015",
-  "verlopen": true,
+  "vibDatum": "24-11-2025",
+  "verlopen": false,
   "taal": "nl",
   "vibPdf": "vib/3679.pdf",
   "alleVibs": [
    {
     "pdf": "vib/3679.pdf",
-    "datum": "08-05-2015",
-    "verlopen": true,
+    "datum": "24-11-2025",
+    "verlopen": false,
     "taal": "nl"
    }
   ],
   "artikelstatus": "active",
-  "status": "onzeker",
-  "problemen": [
-   "Tekst gelezen via tekstherkenning (OCR): kleine kans op leesfouten, controleer bij twijfel de PDF",
-   "VIB is verlopen"
-  ],
+  "status": "ok",
+  "problemen": [],
   "rubrieken": {
    "8": [
     {
      "soort": "kop",
-     "tekst": "8.1 Controleparameters"
-    },
-    {
-     "soort": "alinea",
-     "tekst": "Persoonlijke bescherming"
-    },
-    {
-     "soort": "veld",
-     "kopje": "- Ademhalingsbescherming",
-     "tekst": "Geen speciale ademhalingsbescherming is aanbevolen in normale gebruiksomstandigheden, voorzien van een aangepaste ventilatie."
-    },
-    {
-     "soort": "veld",
-     "kopje": "- Huidbescherming",
-     "tekst": "Handschoenen."
-    },
-    {
-     "soort": "veld",
-     "kopje": "- Oogbescherming",
-     "tekst": "Bril."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Industriéle hygiéne",
-     "tekst": "Een voldoende ventilatie voorzien om stof- en/of dampconcentraties tot een"
-    },
-    {
-     "soort": "alinea",
-     "tekst": "minimum te beperken."
-    },
-    {
-     "soort": "kop",
      "tekst": "8.2 Maatregelen ter beheersing van blootstelling"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Naleving van de aangegeven grenswaarden dient regelmatig gecontroleerd te worden. Algemene gedragslijnen Roken, eten en drinken is niet toegestaan in arbeidslokalen. Blootstellingsscenario’s Er zijn geen blootstellingsscenario’s geïmplementeerd voor dit product. Blootstellingslimieten Beroepsmatige gebruikers vallen onder de regels van de arbeidsomstandighedenwet betreffende maximum concentratie van exponering. Zie de arbeidshygiënische grenswaarden hierboven. Technische maatregelen Betoon algemene voorzichtigheid bij gebruik van het product. Vermijd inademing van gas en stof."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Hygiënische maatregele Tijdens elke pauze in het gebruik van het product en na werktijd moeten geëxponeerde lichaamsdelen afgewassen worden. Let vooral op handen, onderarmen en gezicht. Beheersing van milieublootstelling Geen bijzondere eisen. Individuele beschermingsmaatregelen, zoals persoonlijke beschermingsmiddelen Algemeen Gebruik alleen beschermingsapparatuur met het CE-keurmerk. Luchtwegen"
+    },
+    {
+     "soort": "tabel",
+     "rijen": [
+      [
+       "Type",
+       "Klasse",
+       "Kleur",
+       "Standaard"
+      ]
+     ]
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Normally, personal respiratory equitment is not necessary"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Huid en lichaam"
+    },
+    {
+     "soort": "tabel",
+     "rijen": [
+      [
+       "Aanbevolen",
+       "Type/Categorie",
+       "Normen"
+      ],
+      [
+       "Aanbevolen wordt",
+       "-",
+       "-"
+      ]
+     ]
+    },
+    {
+     "soort": "alinea",
+     "tekst": "speciale werkkleding te dragen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Handen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Ogen Type Normen"
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Bij risico op direct contact of spatgevaar dient gezichtsbescherming gebruikt te worden. EN166"
     }
    ],
    "4": [
@@ -18852,80 +18875,68 @@ const VIB_PRODUCTEN = [
     },
     {
      "soort": "alinea",
-     "tekst": "Eerste hulp maatregelen"
+     "tekst": "Algemeen"
     },
     {
      "soort": "veld",
-     "kopje": "- Inademing",
-     "tekst": "In frisse lucht laten ademen."
-    },
-    {
-     "soort": "veld",
-     "kopje": "- Contact met de huid",
-     "tekst": "Huid wassen met zachte zeep en water."
-    },
-    {
-     "soort": "veld",
-     "kopje": "- Contact met de ogen",
-     "tekst": "Onmiddellijk spoelen met veel water. Medische hulp inroepen indien pijn, knipperen, tranen of roodheid aanhoudt."
-    },
-    {
-     "soort": "veld",
-     "kopje": "- Inslikken",
-     "tekst": "De mond spoelen."
-    },
-    {
-     "soort": "kop",
-     "tekst": "4.2 Belangrijkste acute en uitgestelde symptomen en effecten"
+     "kopje": "Bij ongelukken",
+     "tekst": "Contacteer een arts of het : Tel: +31 (0)88 755 8000 (bereikbaar 24/7). Neem het etiket van het product of dit veiligheidsblad mee. Het telefoonnummer is uitsluitend bestemd om professionele hulpverleners te informeren bij acute vergiftigingen."
     },
     {
      "soort": "alinea",
-     "tekst": "Geen enkel bekend."
+     "tekst": "Bij aanhoudende symptomen of twijfel over de toestand van het slachtoffer moet er een arts ingeschakeld worden. Geef een bewusteloze persoon nooit water of iets dergelijks. Bij inademen Als men moeilijkheden vaststelt tijdens de ademhaling of irritatie van de luchtwegen: Breng de persoon naar buiten en houd hem in de gaten. Bij huidcontact"
     },
     {
-     "soort": "kop",
-     "tekst": "4.3 Vermelding van de vereiste onmiddellijke medische verzorging en speciale behandeling"
+     "soort": "veld",
+     "kopje": "Bij irritatie oogcontact",
+     "tekst": "Was het product eraf. Bij aanhoudende irritatie: Ga naar een arts. Bij"
+    },
+    {
+     "soort": "veld",
+     "kopje": "Bij contact met de ogen Bij inslikken",
+     "tekst": "Spoel direct met water (20-30 °C) gedurende minstens 5 minuten. Verwijder eventuele contactlenzen. Ga naar de dokter."
     },
     {
      "soort": "alinea",
-     "tekst": "Na de EHBO, is geen verdere behandeling vereist, tenzij de symptomen herverschijnen."
+     "tekst": "Als de persoon bij bewustzijn is, spoel dan de mond met water en blijf bij de persoon. Neem direct contact op met de dokter als de persoon zich niet goed voelt en neem dit veiligheidsblad mee of het etiket van het product. Lok het braken, niet uit, behalve als de arts dat adviseert. Laat het hoofd naar voor zakken zodat eventueel braaksel niet terugloopt in mond en hals. Bij verbranding Spoel met flinke hoeveelheden water tot de pijn ophoudt en ga daarna nog 30 minuten door."
+    },
+    {
+     "soort": "kop",
+     "tekst": "4.2 ▼Belangrijkste acute en uitgestelde symptomen en effecten Geen bekend."
+    },
+    {
+     "soort": "kop",
+     "tekst": "4.3 Vermelding van eventueel noodzakelijke onmiddellijke medische verzorging en speciale behandeling Symptomatisch behandelen."
+    },
+    {
+     "soort": "alinea",
+     "tekst": "Informatie voor de arts Neem dit veiligheidsblad met of het etiket van het materiaal gegevens mee."
     }
    ],
    "6": [
     {
      "soort": "kop",
-     "tekst": "6.1 Persoonlijke voorzorgsmaatregelen, beschermde uitrusting en noodprocedures"
+     "tekst": "6.1 Persoonlijke voorzorgsmaatregelen, beschermingsmiddelen en noodprocedures"
     },
     {
-     "soort": "veld",
-     "kopje": "Persoonlijke voorzorgsmaatregelen",
-     "tekst": "Opruimpersoneel uitrusten met aangepaste bescherming."
+     "soort": "alinea",
+     "tekst": "Bij het accidenteel vrijkomen van het product is er altijd een ernstig risico op brand of explosie. Magazijnen die niet branden afkoelen met waternevel. Verwijder zo mogelijk brandbare materialen. Zorg voor voldoende ventilatie. Zorg voor voldoende ventilatie, vooral in afgesloten ruimten. Vermijd inademen van dampen van gemorste stoffen."
     },
     {
      "soort": "kop",
      "tekst": "6.2 Milieuvoorzorgsmaatregelen"
     },
     {
-     "soort": "veld",
-     "kopje": "Voorzorgsmaatregelen voor het",
-     "tekst": "De overheid informeren indien dit produkt een riolering of open water binnendringt."
-    },
-    {
      "soort": "alinea",
-     "tekst": "milieu Niet in riolering of openbare wateren laten wegstromen."
+     "tekst": "Voorkom weglopen naar meren, rivieren, riolering, e.d. Houd onbevoegden uit de buurt van het gemorste product."
     },
     {
      "soort": "kop",
      "tekst": "6.3 Insluitings- en reinigingsmethoden en -materiaal"
     },
     {
-     "soort": "veld",
-     "kopje": "Reinigingsmethoden",
-     "tekst": "De ontstekingsbronnen uitschakelen. Gemorst produkt zo snel mogelijk opruimen d.m.v. een absorberend produkt. Afvalmengsels die propaan/butaan bevatten mogen nooit in een afvoer of riolering worden geloosd waar dampen zich kunnen ophopen die kunnen ontvlammen."
-    },
-    {
      "soort": "alinea",
-     "tekst": "Matrix | VEILIGHEIDSINFORMATIEBLAD [— zee uien"
+     "tekst": "Beperk uitstoot en vang op met granulaat of iets dergelijks, voer af volgens de regels voor gevaarlijk afval. Verzamel gemorst materiaal met onbrandbaar, absorberend materiaal, bijvoorbeeld zand, aarde, vermiculiet of diatomeeënaarde en doe het in een container voor verwijdering volgens de lokale voorschriften. Schoonmaken wordt voor zover mogelijk met schoonmaakmiddelen gedaan. Vermijd oplosmiddelen."
     },
     {
      "soort": "kop",
@@ -18933,7 +18944,7 @@ const VIB_PRODUCTEN = [
     },
     {
      "soort": "alinea",
-     "tekst": "Zie Rubrieken 7 en 8."
+     "tekst": "Zie het rubriek \"Instructies voor verwijdering\" over hoe om te gaan met afval. Zie het rubriek over 8 \"Maatregelen ter beheersing van blootstelling/persoonlijke bescherming\" voor beschermingsregelingen."
     }
    ],
    "5": [
@@ -18943,59 +18954,39 @@ const VIB_PRODUCTEN = [
     },
     {
      "soort": "veld",
-     "kopje": "Speciale gevaren die door de stof of |",
-     "tekst": "Alcoholschuim."
-    },
-    {
-     "soort": "alinea",
-     "tekst": "het mengsel worden veroorzaakt"
+     "kopje": "Geschikte blusmiddelen",
+     "tekst": "alcoholbestendig schuim, koolzuur, poeder, waternevel."
     },
     {
      "soort": "veld",
-     "kopje": "Blusmiddelen",
-     "tekst": "Het water verstuiven. Droog poeder. Koolstofdioxyde. Schuim."
+     "kopje": "Ongeschikte blusmiddelen",
+     "tekst": "Geen waterstraal gebruiken, dit kan de brand verspreiden."
     },
     {
      "soort": "kop",
      "tekst": "5.2 Speciale gevaren die door de stof of het mengsel worden veroorzaakt"
     },
     {
+     "soort": "alinea",
+     "tekst": "Zeer licht ontvlambare aerosol. Houder onder druk. Bij brand of verhitting zal de druk toenemen en kan de verpakking barsten. Kan bij gebruik een ontvlambaar/ontplofbaar damp-luchtmengsel vormen. Brand zal dichte rook ontwikkelen. Blootstelling aan afbraakproducten kan een gevaar voor de gezondheid opleveren. Gesloten houders die blootgesteld worden aan vuur, afkoelen met water. Laat het bluswater niet in riolering of waterleiding weglopen. Als het product wordt blootgesteld aan hoge temperaturen, bv. in situaties van brand, kunnen er gevaarlijke"
+    },
+    {
      "soort": "veld",
-     "kopje": "Specifieke risico's",
-     "tekst": "Dampen mengen zich goed met lucht, explosieve mengsels vormend."
+     "kopje": "afbraakproducten ontstaan. Deze zijn",
+     "tekst": "Carbonoxiden (CO / CO2)"
     },
     {
      "soort": "kop",
-     "tekst": "5.3 Advies voor brandweerlieden"
-    },
-    {
-     "soort": "veld",
-     "kopje": "Brandklasse",
-     "tekst": "Zeer licht ontvlambaar."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Brand- en explosiebeveiliging",
-     "tekst": "Brandzone niet betreden zonder aangepaste veiligheidsuitrusting, inclusief ademhalingsbescherming."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Preventie",
-     "tekst": "Geen open vuur. Rookverbod."
-    },
-    {
-     "soort": "veld",
-     "kopje": "Speciale procedures",
-     "tekst": "Wees uiterst voorzichtig wanneer een scheikundige brand bestreden wordt."
+     "tekst": "5.3 ▼Advies voor brandweerlieden"
     },
     {
      "soort": "alinea",
-     "tekst": "Vermijden dat (gebruikt) bluswater in het milieu terechtkomt."
+     "tekst": "Normaal beschermkleding en volledige ademhalingsbescherming. Bij direct contact met de chemicaliën Artsen en medisch personeel"
     },
     {
      "soort": "veld",
-     "kopje": "Aangrenzende branden",
-     "tekst": "Een verpulvering of een waternevel gebruiken om de naburige uitrusting af te koelen."
+     "kopje": "met NVIC contact opnemen",
+     "tekst": "Tel: +31 (0)88 755 8000 (bereikbaar 24/7)"
     }
    ],
    "13": [
@@ -19004,13 +18995,12 @@ const VIB_PRODUCTEN = [
      "tekst": "13.1 Afvalverwerkingsmethoden"
     },
     {
-     "soort": "veld",
-     "kopje": "Algemeen",
-     "tekst": "Voorkom lozing in het milieu."
+     "soort": "alinea",
+     "tekst": "Dit product valt onder de wetgeving inzake gevaarlijke afvalstoffen. (*) In de mate dat het materiaal niet is onderworpen aan regelmatige tests op de vorming van peroxiden moet het afval worden behandeld als explosief afval. HP 3 - Brandgevaarlijk Inhoud/verpakking afvoeren naar overeenkomstig de plaatselijke/regionale/nationale/internationale voorschriften."
     },
     {
      "soort": "alinea",
-     "tekst": "Houder onder druk - Ook na gebruik, niet doorboren of verbranden. Eenmaal volledig leeg, zijn de containers recycleerbaar zoals elke andere verpakking. Indien niet leeg verpakking naar inzamelpunt voor gevaarlijk of bijzonder afval brengen. Op een veilige manier opruimen in overeenstemming met lokale/nationale voorschriften. Deze stof en de verpakking naar inzamelpunt voor gevaarlijk of bijzonder afval brengen."
+     "tekst": "Verordening (EU) Nr. 1357/2014 van de Commissie van 18 december 2014 betreffende afvalstoffen. Euralcode 16 05 04* Gassen in drukhouders (inclusief halonen) die gevaarlijke stoffen bevatten Verontreinigde emballage Verpakking met restinhoud van het product wegwerken volgens dezelfde voorwaarden als het product."
     }
    ]
   }
