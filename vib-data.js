@@ -54575,6 +54575,52 @@ const VIB_PRODUCTEN = [
   }
  },
  {
+  "productId": 56519,
+  "naam": "W'eau Turbo Anti groen & Anti alg - 1 liter",
+  "sku": "STKY-00056519",
+  "ean": [
+   "8721098156180"
+  ],
+  "foto": "",
+  "unNummers": [
+   "UN2924"
+  ],
+  "vibDatum": "",
+  "verlopen": false,
+  "taal": "",
+  "vibPdf": "",
+  "alleVibs": [],
+  "artikelstatus": "new",
+  "status": "geen-vib",
+  "problemen": [
+   "Geen VIB (PDF) in Stocky"
+  ],
+  "rubrieken": {}
+ },
+ {
+  "productId": 56520,
+  "naam": "W'eau Turbo Anti groen & Anti alg - 5 liter",
+  "sku": "STKY-00056520",
+  "ean": [
+   "8721098156197"
+  ],
+  "foto": "",
+  "unNummers": [
+   "UN2924"
+  ],
+  "vibDatum": "",
+  "verlopen": false,
+  "taal": "",
+  "vibPdf": "",
+  "alleVibs": [],
+  "artikelstatus": "new",
+  "status": "geen-vib",
+  "problemen": [
+   "Geen VIB (PDF) in Stocky"
+  ],
+  "rubrieken": {}
+ },
+ {
   "productId": 7971,
   "naam": "W'eau vloeibaar vlokmiddel - 1 liter",
   "sku": "STKY-00007971",
