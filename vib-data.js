@@ -5538,6 +5538,29 @@ const VIB_PRODUCTEN = [
   }
  },
  {
+  "productId": 56627,
+  "naam": "Aquamarina - onderdeel - AMgo PFS li-ion accupakket EU (vervangt B0304882)",
+  "sku": "STKY-00056627",
+  "ean": [
+   "B0304903"
+  ],
+  "foto": "",
+  "unNummers": [
+   "UN3480"
+  ],
+  "vibDatum": "",
+  "verlopen": false,
+  "taal": "",
+  "vibPdf": "",
+  "alleVibs": [],
+  "artikelstatus": "new",
+  "status": "geen-vib",
+  "problemen": [
+   "Geen VIB (PDF) in Stocky"
+  ],
+  "rubrieken": {}
+ },
+ {
   "productId": 47069,
   "naam": "Bayrol Calcinex - 1 Liter",
   "sku": "STKY-00047069",
